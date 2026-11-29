@@ -402,6 +402,27 @@ local roomReplacements = {
 			{ GlobalVoiceLines = "StartPackagedBountyRunVoiceLines" },
 			-- TODO: Normal Melinoe voicelines
 		},
+		-- For Achilles
+		ExitVoiceLines = {
+			ObjectType = "ModsNikkelMHadesBiomes_NPC_Achilles_01",
+			{
+				ChanceToPlay = 0.5,
+				RandomRemaining = true,
+				BreakIfPlayed = true,
+				PreLineAnim = "AchillesIdleGreeting",
+				Cooldowns = {
+					{ Name = "AchillesAnyQuipSpeech", Time = 12 },
+				},
+				-- Be well.
+				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0060", RequiredFalsePlayedThisRoom = { "/VO/Modsnikkelmhadesbiomesachilles_0060" } },
+				-- Be strong.
+				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0061", RequiredFalsePlayedThisRoom = { "/VO/Modsnikkelmhadesbiomesachilles_0061" } },
+				-- Keep at it.
+				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0373", RequiredFalsePlayedThisRoom = { "/VO/Modsnikkelmhadesbiomesachilles_0373" } },
+				-- Just watch yourself.
+				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0369", RequiredFalsePlayedThisRoom = { "/VO/Modsnikkelmhadesbiomesachilles_0369" } },
+			},
+		},
 	},
 
 	X_Reprieve01 = {

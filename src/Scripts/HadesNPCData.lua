@@ -382,13 +382,13 @@ mod.PresetEventArgs = mod.PresetEventArgs or {
 			-- 		{ Cue = "/VO/ZagreusHome_2585" },
 			-- 	},
 			-- },
-			{
-				BreakIfPlayed = true,
-				RequiredQueuedTextLines = "AchillesRevealsGuanYuAspect01",
-				SuccessiveChanceToPlay = 0.33,
-				-- Your Highness, over here.
-				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0163" },
-			},
+			-- {
+			-- 	BreakIfPlayed = true,
+			-- 	RequiredQueuedTextLines = "AchillesRevealsGuanYuAspect01",
+			-- 	SuccessiveChanceToPlay = 0.33,
+			-- 	-- Your Highness, over here.
+			-- 	{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0163" },
+			-- },
 			{
 				BreakIfPlayed = true,
 				RequiredAnyQueuedTextLines = { "MyrmidonReunionQuestComplete" },
@@ -410,19 +410,22 @@ mod.PresetEventArgs = mod.PresetEventArgs or {
 			-- 	-- A moment, lad?
 			-- 	{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0008" },
 			-- },
-			{
-				PlayOnce = true,
-				BreakIfPlayed = true,
-				RequiredTrueFlags = { "InFlashback" },
-				SuccessiveChanceToPlay = 0.33,
-				-- Suggest you hurry in there, lad...
-				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0184" },
-			},
+			-- {
+			-- 	PlayOnce = true,
+			-- 	BreakIfPlayed = true,
+			-- 	RequiredTrueFlags = { "InFlashback" },
+			-- 	SuccessiveChanceToPlay = 0.33,
+			-- 	-- Suggest you hurry in there, lad...
+			-- 	{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0184" },
+			-- },
 			{
 				BreakIfPlayed = true,
 				RandomRemaining = true,
 				SuccessiveChanceToPlay = 0.25,
 				RequiresNullAmbientMusicId = true,
+				Cooldowns = {
+					{ Name = "AchillesAnyQuipSpeech", Time = 12 },
+				},
 				-- You've returned.
 				{ Cue = "/VO/Modsnikkelmhadesbiomesachilles_0007" },
 				-- Hey, lad.
