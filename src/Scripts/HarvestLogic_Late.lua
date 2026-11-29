@@ -9,15 +9,14 @@ modutil.mod.Path.Context.Wrap("SetupHarvestPoints", function(currentRoom, harves
 
 	-- To replace which Ids get used to place the current harvest point
 	modutil.mod.Path.Wrap("GetInactiveIdsByType", function(base, args)
-		-- Only use different logic if we are in a modded run, but not in Chaos, as that has proper harvest point placements
-		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and game.CurrentRun.CurrentRoom and game.CurrentRun.CurrentRoom.RoomSetName ~= "Chaos" then
-			if game.Contains({ "HarvestPoint", "ShovelPoint", "PickaxePoint", "ExorcismPoint" }, args.Name) then
-				local innerCurrentRoom = game.CurrentRun.CurrentRoom
+		-- Only use different logic if we are in a modded run and room
+		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and mod.ModdedRoomNamesSet[currentRoom.Name] then
+			if harvestLocationChoiceKeys[args.Name] ~= nil then
 				local eligibleIds = {}
 				local ineligibleSpawnPointIds = {}
 				-- Get a list of predetermined spawn points set in the room's encounter that we can't use
-				if innerCurrentRoom.Encounter and innerCurrentRoom.Encounter.SpawnWaves then
-					for _, wave in ipairs(innerCurrentRoom.Encounter.SpawnWaves) do
+				if currentRoom.Encounter and currentRoom.Encounter.SpawnWaves then
+					for _, wave in ipairs(currentRoom.Encounter.SpawnWaves) do
 						if wave.Spawns then
 							for _, spawn in ipairs(wave.Spawns) do
 								if spawn.SpawnOnIds then
@@ -64,16 +63,16 @@ modutil.mod.Path.Context.Wrap("SetupHarvestPoints", function(currentRoom, harves
 				eligibleIds = eligibleIds or {}
 
 				local usedIds = {}
-				for _, usedId in ipairs(innerCurrentRoom.ExorcismPointChoices or {}) do
+				for _, usedId in ipairs(currentRoom.ExorcismPointChoices or {}) do
 					usedIds[usedId] = true
 				end
-				for _, usedId in ipairs(innerCurrentRoom.ShovelPointChoices or {}) do
+				for _, usedId in ipairs(currentRoom.ShovelPointChoices or {}) do
 					usedIds[usedId] = true
 				end
-				for _, usedId in ipairs(innerCurrentRoom.HarvestPointChoicesIds or {}) do
+				for _, usedId in ipairs(currentRoom.HarvestPointChoicesIds or {}) do
 					usedIds[usedId] = true
 				end
-				for _, usedId in ipairs(innerCurrentRoom.PickaxePointChoices or {}) do
+				for _, usedId in ipairs(currentRoom.PickaxePointChoices or {}) do
 					usedIds[usedId] = true
 				end
 
@@ -102,7 +101,7 @@ modutil.mod.Path.Context.Wrap("SetupHarvestPoints", function(currentRoom, harves
 
 	-- For our modded harvest points, we need to spawn a new obstacle, as we don't use the preset Ids
 	modutil.mod.Path.Wrap("SetupObstacle", function(base, obstacle, replaceOnlyNull, args)
-		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and game.CurrentRun.CurrentRoom and game.CurrentRun.CurrentRoom.RoomSetName ~= "Chaos" then
+		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and mod.ModdedRoomNamesSet[currentRoom.Name] then
 			local moddedResourceAnimations = {
 				-- Plants
 				"HarvestPoint_ModsNikkelMHadesBiomes_PlantTartarus",
@@ -125,7 +124,7 @@ modutil.mod.Path.Context.Wrap("SetupHarvestPoints", function(currentRoom, harves
 				currentRoom.ModsNikkelMHadesBiomesResourcePointIds = currentRoom.ModsNikkelMHadesBiomesResourcePointIds or {}
 				-- Choose a new location if the picked ID is too close to a Chaos or Erebus Gate, or another resource
 				local blockerIds = GetIdsByType({ Names = { "SecretDoor", "ShrinePointDoor" } }) or {}
-				for _, resourcePointId in ipairs(currentRoom.ModsNikkelMHadesBiomesResourcePointIds or {}) do
+				for _, resourcePointId in ipairs(currentRoom.ModsNikkelMHadesBiomesResourcePointIds) do
 					table.insert(blockerIds, resourcePointId)
 				end
 				local selectedId = mod.RemoveRandomLocationIdWithBlockerIds(harvestLocationLists[obstacle.Name], blockerIds,

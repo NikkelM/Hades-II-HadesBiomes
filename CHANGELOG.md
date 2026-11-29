@@ -136,6 +136,7 @@ Other fixes and improvements:
 - Fixed: After returning to the Crossroads after the ending sequence, music from the Music Player can briefly play before the outro narration begins.
 - Fixed: If playing with controller and a Hex is ready after Hades' boss fight completes, using the "Proceed" action to enter the Surface after the true ending of Zagreus' Journey fires the Hex at the same time as exiting the room.
 - Fixed: Blood Triad progress and indicators are cleared when enemies teleport.
+- Fixed: In rare cases during interactions with other mods, resource points may spawn incorrectly on vanilla Hades II maps.
 - Fixed: Flying bats are missing on many maps in Tartarus and Asphodel.
 - Fixed: A small number of enemy attacks may have unintended behaviour in rare cases, caused by legacy properties not being migrated correctly due to unstable ordering.
 - Fixed: During Dream Dives, if the "Vow of Menace" is active and wants to replace certain non-replaceable enemies, those enemies incorrectly receive the scaling from the next biome, instead of their own.
