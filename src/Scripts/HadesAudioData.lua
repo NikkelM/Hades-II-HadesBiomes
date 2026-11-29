@@ -3807,7 +3807,6 @@ mod.GlobalVoiceLines = mod.GlobalVoiceLines or {
 		PreLineWait = 0.55,
 		PlayOnce = true,
 		PlayOnceContext = "ModsNikkelMHadesBiomes_SnakeSightedVO",
-		GameStateRequirements = {},
 		{ Cue = "/VO/Melinoe_1958", Text = "Oh?" },
 	},
 	ModsNikkelMHadesBiomes_SnakeFamiliarFledVoiceLines = {
