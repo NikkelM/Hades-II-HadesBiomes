@@ -652,7 +652,6 @@ local function on_ready_late()
 	import "Scripts/WeaponUpgradeLogic_Late.lua"
 
 	import "Scripts/Meta/PonyMenuLogic_Late.lua"
-	import "Scripts/DraconFamiliarIntegration.lua"
 
 	mod.FinishedLoading = true
 end

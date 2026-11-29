@@ -25,7 +25,15 @@ modutil.mod.Path.Wrap("DoPatches", function(base)
 				end
 			end
 
-			for _, costumeName in ipairs(mod.ModdedFamiliarCostumeIds) do
+			local moddedSnakeFamiliarCostumeIds = {
+				"ModsNikkelMHadesBiomes_FamiliarCostume_SnakeDefault",
+				"ModsNikkelMHadesBiomes_FamiliarCostume_SnakeDelphic",
+				"ModsNikkelMHadesBiomes_FamiliarCostume_SnakePuppet",
+				"ModsNikkelMHadesBiomes_FamiliarCostume_SnakeRegal",
+				"ModsNikkelMHadesBiomes_FamiliarCostume_SnakeLernaean",
+				"ModsNikkelMHadesBiomes_FamiliarCostume_SnakeNightmare",
+			}
+			for _, costumeName in ipairs(moddedSnakeFamiliarCostumeIds) do
 				game.UnlockWorldUpgrade(costumeName)
 			end
 			mod.DebugPrint("Permanently unlocked all cosmetics!", 3)

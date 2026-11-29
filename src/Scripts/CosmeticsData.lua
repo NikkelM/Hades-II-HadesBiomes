@@ -6719,7 +6719,6 @@ CosmeticsAPI.RegisterCardBack({
 	CardBackPath = "NikkelM-HadesBiomesCosmeticsCardbacks\\GUI\\Screens\\Cardback\\CardBackGodsHermes",
 })
 -- #endregion
-
 -- #endregion
 
 -- #region Chthonic Chids
@@ -7758,3 +7757,6 @@ CosmeticsAPI.RegisterChthonicChid({
 CosmeticsAPI.RegisterCrossroadsPackages({ "NikkelM-HadesBiomesCosmetics" })
 -- Register the arcana card back package to be loaded automatically by the CosmeticsAPI
 CosmeticsAPI.RegisterCardBackPackages({ "NikkelM-HadesBiomesCosmeticsCardbacks" })
+
+-- The Dracon Familiar mod registers the exit charm itself
+table.insert(mod.ModdedCosmeticIds, _PLUGIN.guid .. "." .. "Cosmetic_ExitCharm_SnakeFamiliar")
