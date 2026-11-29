@@ -101,6 +101,7 @@ function mod.ModsNikkelMHadesBiomesBiomeMapPresentation(source, args)
 	SetThingProperty({ Property = "GrannyModel", Value = "MelMarker_Mesh", DestinationId = melId })
 	SetAnimation({ Name = "MelMarkerIdle", DestinationId = melId })
 
+	local melAngle = math.atan2(-args.HeroMoveOffsetY, args.HeroMoveOffsetX)
 	local playerTeamIds = { melId }
 	local familiarId = nil
 	if game.MapState.FamiliarUnit ~= nil and game.MapState.FamiliarUnit.MarkerModel ~= nil then
@@ -117,6 +118,24 @@ function mod.ModsNikkelMHadesBiomesBiomeMapPresentation(source, args)
 			DestinationId = familiarId
 		})
 		SetAnimation({ Name = game.MapState.FamiliarUnit.MarkerIdleAnimation, DestinationId = familiarId })
+		-- For SnakeFamiliar/Ophis
+		if game.MapState.FamiliarUnit.MarkerTexture ~= nil then
+			SetThingProperty({ Property = "GrannyTexture", Value = game.MapState.FamiliarUnit.MarkerTexture, DestinationId = familiarId })
+		end
+		if game.MapState.FamiliarUnit.MarkerBaseModel ~= nil then
+			local modelAngle = math.atan2(2 * math.sin(melAngle), math.cos(melAngle))
+			local baseId = SpawnObstacle({
+				Name = "BlankObstacle3D",
+				Group = "Combat_Menu_TraitTray_Backing",
+				SortById = true,
+				DestinationId = familiarId,
+				Attach = true,
+				OffsetX = game.MapState.FamiliarUnit.MarkerBaseFacingOffset.X * math.cos(modelAngle),
+				OffsetY = -game.MapState.FamiliarUnit.MarkerBaseFacingOffset.Y * math.sin(modelAngle),
+			})
+			SetThingProperty({ Property = "GrannyModel", Value = game.MapState.FamiliarUnit.MarkerBaseModel, DestinationId = baseId })
+			SetAnimation({ Name = game.MapState.FamiliarUnit.MarkerBaseAnimation, DestinationId = baseId })
+		end
 		table.insert(playerTeamIds, familiarId)
 	end
 
@@ -143,7 +162,6 @@ function mod.ModsNikkelMHadesBiomesBiomeMapPresentation(source, args)
 		end
 	end
 
-	local melAngle = math.atan2(-args.HeroMoveOffsetY, args.HeroMoveOffsetX)
 	SetAngle({ Ids = playerTeamIds, Angle = math.deg(melAngle) })
 
 	local cameraDestinationId = SpawnObstacle({
