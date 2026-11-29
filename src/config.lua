@@ -66,9 +66,9 @@ local configDesc = {
     z_UnlockGameplayIncantations =
     "NOT REVERSIBLE! If enabled, permanently unlocks all non-story incantations added by Zagreus' Journey. Disabling this later on does not undo the unlocks.",
     z_UnlockAllCosmetics =
-    "NOT REVERSIBLE! If enabled, permanently unlocks all cosmetics and Arcana card-back packs added by Zagreus' Journey. Does not grant the badges you can unlock at the Spirit Mixer. Disabling this later on does not undo the unlocks.",
+    "NOT REVERSIBLE! If enabled, permanently unlocks all cosmetics, Arcana card-back packs and familiar forms added by Zagreus' Journey. Does not grant the badges you can unlock at the Spirit Mixer. Disabling this later on does not undo the unlocks.",
     z_UnlockAllKeepsakesAndCompanions =
-    "Reversible, but permanently upgrades all companions to rank 5. Immediately unlocks all keepsakes and companions added by Zagreus' Journey (except those not yet unlockable). Disabling this setting will re-lock those not yet unlocked naturally again.",
+    "Partially reversible. Immediately unlocks all keepsakes, companions and animal familiars added by Zagreus' Journey (except those not yet unlockable). Disabling this setting will re-lock keepsakes and companions not yet unlocked naturally, but permanently unlocks new familiars, and companions stay at rank 5.",
   },
   debugging = {
     hadesGameFolder =
