@@ -452,7 +452,7 @@ local hadesProjectilesModifications = {
 
 	-- #region COMPANIONS/ASSISTS
 	DusaFreezeShotNonHoming = {
-		Damage = 85,
+		Damage = 100,
 	},
 	-- #endregion
 
@@ -518,7 +518,7 @@ local addProjectiles = {
 		CheckUnitImpact = false,
 		CheckObstacleImpact = false,
 		UnlimitedUnitPenetration = true,
-		Damage = 3000,
+		Damage = 3500,
 		ImpactVelocity = 0,
 		UseArmor = false,
 		UseVulnerability = false,
@@ -574,7 +574,7 @@ local addProjectiles = {
 		CheckUnitImpact = false,
 		CheckObstacleImpact = false,
 		UnlimitedUnitPenetration = true,
-		Damage = 2000,
+		Damage = 2300,
 		ImpactVelocity = 0,
 		UseArmor = false,
 		UseVulnerability = false,
@@ -619,7 +619,7 @@ local addProjectiles = {
 		CheckUnitImpact = false,
 		CheckObstacleImpact = false,
 		UnlimitedUnitPenetration = true,
-		Damage = 2000,
+		Damage = 2300,
 		ImpactVelocity = 0,
 		UseArmor = false,
 		UseVulnerability = false,
@@ -651,7 +651,7 @@ local addProjectiles = {
 		DetonateFx = "ThanatosAoE",
 		StartFx = "ThanatosAssist",
 		Type = "INSTANT",
-		Damage = 4000,
+		Damage = 4500,
 		DamageRadius = 750.0,
 		DamageRadiusScaleY = 0.5,
 		ImpactFx = "ThanatosDeathsHead",
@@ -677,7 +677,7 @@ local addProjectiles = {
 		Name = "NPC_Sisyphus_01_Assist",
 		InheritFrom = "RubbleFall",
 		DetonateFx = "BouldyImpact",
-		Damage = 1300,
+		Damage = 1500,
 		DamageRadius = 350.0,
 		DamageRadiusScaleX = 1.175,
 		DamageRadiusScaleY = 0.56,

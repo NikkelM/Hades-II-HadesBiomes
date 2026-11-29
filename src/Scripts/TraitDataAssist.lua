@@ -97,7 +97,7 @@ local newTraitData = {
 			AssistPresentationColor = { 200, 0, 255, 255 },
 			AssistPostWeaponSlowDuration = 0.1,
 		},
-		AssistDamage = 3000,
+		AssistDamage = 3500,
 		RemainingUses = { BaseValue = 1 },
 		DoesNotAutomaticallyExpire = true,
 		ExtractValues = {
@@ -200,7 +200,7 @@ local newTraitData = {
 			AssistPresentationColor = { 140, 255, 200, 255 },
 			AssistPostWeaponSlowDuration = 0.05,
 		},
-		AssistDamage = 2000,
+		AssistDamage = 2300,
 		RemainingUses = { BaseValue = 1 },
 		DoesNotAutomaticallyExpire = true,
 		ExtractValues = {
@@ -286,7 +286,7 @@ local newTraitData = {
 			AssistPresentationPortraitOffsetY = 45,
 			AssistPresentationColor = { 200, 0, 255, 255 },
 		},
-		AssistDamage = 4000,
+		AssistDamage = 4500,
 		RemainingUses = { BaseValue = 1 },
 		DoesNotAutomaticallyExpire = true,
 		ExtractValues = {
@@ -405,7 +405,7 @@ local newTraitData = {
 			AssistPresentationColor = { 110, 255, 0, 255 },
 			AssistPresentationPortraitOffsetY = 35,
 		},
-		AssistDamage = 1300,
+		AssistDamage = 1500,
 		RemainingUses = { BaseValue = 1 },
 		DoesNotAutomaticallyExpire = true,
 		ExtractValues = {
