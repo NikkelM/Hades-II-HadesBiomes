@@ -131,6 +131,8 @@ modutil.mod.Path.Wrap("SetupUnit", function(base, unit, currentRun, args)
 
 			if currentRun.IsDreamRun and unit.DreamBiomeData ~= nil then
 				-- Apply the mod multiplier to the DreamBiomeData during Dream Dives
+				-- Apply to a copy to prevent compounding scaling in interactions with other mods also applying scaling
+				unit.DreamBiomeData = game.DeepCopyTable(unit.DreamBiomeData)
 				for _, dreamBiomeData in pairs(unit.DreamBiomeData) do
 					if dreamBiomeData.DataOverrides ~= nil and dreamBiomeData.DataOverrides.HealthMultiplier ~= nil then
 						dreamBiomeData.DataOverrides.HealthMultiplier = dreamBiomeData.DataOverrides.HealthMultiplier *
