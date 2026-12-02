@@ -1130,6 +1130,7 @@ local enemyModifications = {
 	},
 	PunchingBagUnitSuperElite = {
 		EliteAttributeOptions = game.CombineTables(game.EnemySets.GenericEliteAttributes, { "Rifts", "Metallic", }),
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	BaseThug = {
 		ModsNikkelMHadesBiomesEffectVfxOffsetZ = 130,
@@ -1158,6 +1159,7 @@ local enemyModifications = {
 	},
 	DisembodiedHandSuperElite = {
 		EliteAttributeOptions = game.CombineTables(game.EnemySets.GenericEliteAttributes, { "Hex", "Metallic", }),
+		DreamBiomeData = styxEnemyDreamBiomeData,
 		GeneratorData = {
 			BlockSolo = true,
 		},
@@ -1184,6 +1186,7 @@ local enemyModifications = {
 			AIFireTicksMax = 1,
 			AIFireTicksCooldown = 0.07,
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ThiefMineLayer = {
 		StunAnimations = { Default = "EnemyWretchThiefOnHit" },
@@ -1243,6 +1246,7 @@ local enemyModifications = {
 	},
 	SwarmerSuperElite = {
 		BlockAttributes = { "HeavyArmor", "Orbit", "SpreadHitShields" },
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	LightSpawner = {
 		StunAnimations = { Default = "SpawnerAttackAnim", },
@@ -1313,6 +1317,7 @@ local enemyModifications = {
 		OnDamagedFireProjectilesCooldown = 0.2,
 		OnDamagedWeapons = mod.NilValue,
 		ModsNikkelMHadesBiomesEffectVfxOffsetZ = 320,
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	HeavyRangedSplitterFragment = {
 		MaxHealth = 40,
@@ -1335,6 +1340,7 @@ local enemyModifications = {
 		BlockCharm = true,
 		RunHistoryKilledByName = "HeavyRangedSplitterMinibossSuperElite",
 		ModsNikkelMHadesBiomesIgnoreDeathAngle = true,
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	WretchAssassin = {
 		MaxHealth = 400,
@@ -1358,6 +1364,7 @@ local enemyModifications = {
 		-- Still targets the player for some reason
 		BlockRaiseDead = true,
 		IgnoreSprintPhasingStasisStun = true,
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	-- #endregion
 	-- #region TARTARUS - Bosses
@@ -1752,6 +1759,7 @@ local enemyModifications = {
 		RunHistoryKilledByName = "BloodlessNaked",
 		BlockAttributes = { "Blink", "Fog", },
 		EliteAttributeOptions = game.CombineTables(game.EnemySets.GenericEliteAttributes, { "Rifts", }),
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	BloodlessNakedBerserker = {
 		ModsNikkelMHadesBiomesOriginalHadesTwoEnemy = true,
@@ -1906,6 +1914,7 @@ local enemyModifications = {
 		RunHistoryKilledByName = "BloodlessPitcher",
 		BlockAttributes = { "Blink", "Fog", },
 		EliteAttributeOptions = game.CombineTables(game.EnemySets.GenericEliteAttributes, { "Hex", "Metallic", }),
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	HadesSpreadShotUnit = {
 		ModsNikkelMHadesBiomesOriginalHadesTwoEnemy = true,
@@ -1995,6 +2004,7 @@ local enemyModifications = {
 		-- Give it the elite weapon instead of the normal one
 		WeaponOptions = { "RangedBurrowerBurrow", "RangedBurrowerWeaponElite" },
 		BlockAttributes = { "Blink", "Orbit", },
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	CrusherUnit = {
 		StunAnimations = { Default = "CrusherUnitOnHit" },
@@ -2047,6 +2057,7 @@ local enemyModifications = {
 			AIMoveWithinRangeTimeoutMax = 3,
 			PostTouchdownMinDuration = 1.5,
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ShieldRanged = {
 		MaxHealth = 480,
@@ -2077,6 +2088,7 @@ local enemyModifications = {
 			[2] = { ParentDeathAnimation = "HealRangedCrystal2Shatter" },
 			[3] = { ParentDeathAnimation = "HealRangedCrystal3Shatter" },
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	-- #endregion
 	-- #region ASPHODEL - Minibosses
@@ -2130,6 +2142,7 @@ local enemyModifications = {
 		RunHistoryKilledByName = "HitAndRunUnit",
 		BlockRaiseDead = false,
 		IgnoreSprintPhasingStasisStun = true,
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	CrusherUnitElite = {
 		MaxHealth = 800,
@@ -2409,6 +2422,7 @@ local enemyModifications = {
 		ModsNikkelMHadesBiomesIgnoreDeathAngle = true,
 		DeathAnimation = "ShadeNakedDeathVFX",
 		DeathFx = "null",
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ShadeNakedEliteTrap = {
 		UseActivatePresentation = false,
@@ -2465,6 +2479,7 @@ local enemyModifications = {
 			OnDeathFireWeapons = {},
 		},
 		BlockAttributes = { "Fog", },
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ShadeBowUnit = {
 		StunAnimations = { Default = "ShadeBow_OnHit" },
@@ -2504,6 +2519,7 @@ local enemyModifications = {
 		SpellSummonDataOverrides = {
 			OnDeathFireWeapons = {},
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ShadeShieldUnit = {
 		StunAnimations = { Default = "ShadeShield_OnHit" },
@@ -2536,6 +2552,7 @@ local enemyModifications = {
 		SpellSummonDataOverrides = {
 			OnDeathFireWeapons = {},
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ShadeSwordUnit = {
 		StunAnimations = { Default = "ShadeSword_OnHit" },
@@ -2565,6 +2582,7 @@ local enemyModifications = {
 		SpellSummonDataOverrides = {
 			OnDeathFireWeapons = {},
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ShieldRangedElite = {
 		BlockAttributes = { "ExtraDamage", "Vacuuming", "Unflinching", "Blink" },
@@ -2648,6 +2666,7 @@ local enemyModifications = {
 				},
 			},
 		},
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	ChariotSuicide = {
 		StunAnimations = { Default = "ChariotSuicideOnHit" },
@@ -2701,6 +2720,7 @@ local enemyModifications = {
 		-- Explicitly allow raising with Night Bloom
 		BlockRaiseDead = false,
 		IgnoreSprintPhasingStasisStun = true,
+		DreamBiomeData = styxEnemyDreamBiomeData,
 	},
 	-- #endregion
 	-- #region ELYSIUM - Minibosses

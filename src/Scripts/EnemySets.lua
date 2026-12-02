@@ -639,7 +639,7 @@ mod.EnemyBelongsToBiome = {
 	RatThugMiniboss = "Styx",
 	ThiefImpulseMineLayerMiniboss = "Styx",
 	HeavyRangedForkedMiniboss = "Styx",
-	-- STYX - EM HADES
+	-- STYX - HADES SUMMONS
 	BloodlessPitcherSuperElite = "Styx",
 	ShadeShieldUnitSuperElite = "Styx",
 	ShadeSpearUnitSuperElite = "Styx",
@@ -658,6 +658,9 @@ mod.EnemyBelongsToBiome = {
 	HeavyRangedSplitterMinibossSuperElite = "Styx",
 	CrusherUnitSuperElite = "Styx",
 	FlurrySpawnerSuperElite = "Styx",
+	-- These two are created by SuperElite enemies
+	HeavyRangedSplitterFragmentSuperElite = "Styx",
+	ShadeNakedSuperElite = "Styx",
 }
 for oldName, newName in pairs(mod.EnemyNameMappings) do
 	mod.UpdatePropertyName(mod.EnemyBelongsToBiome, oldName, newName, {}, "EnemyBelongsToBiome")
