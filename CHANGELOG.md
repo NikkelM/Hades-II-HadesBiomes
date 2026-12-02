@@ -125,7 +125,7 @@ Other fixes and improvements:
 - Fixed: If no Hex is owned yet, entering Styx may offer one as both an item in the shop and a reward on a door, causing you to own two Hexes when picking both.
 - Fixed: Hades' portrait does not show during some of his taunt voicelines, e.g. after boss fights or Erebus encounters.
 - Fixed: Goddess Mode does not reduce enemy health in Zagreus' Journey regions during Dream Dives.
-- Fixed: Enemies have unexpectedly continuously higher and higher health and armour multipliers than expected during Endless Dream Dives after the fourth region through the Dream Dive Tweaks mod.
+- Fixed: Enemies have unexpectedly continuously higher and higher health and armour multipliers than expected during Endless Dream Dives after the twelfth region through the Dream Dive Tweaks mod.
 - Fixed: After dying in a room with enemies that have "tethers" (e.g. the Hydra or Brimstones), after returning to the Crossroads, some objects may randomly disappear or be placed in unexpected locations.
 - Fixed: The timer sound keeps ticking when dying during an survival encounter.
 - Fixed: Thanatos encounters do not force at least one elite enemy type to appear.
