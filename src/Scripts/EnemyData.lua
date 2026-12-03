@@ -1346,10 +1346,14 @@ local enemyModifications = {
 		MaxHealth = 400,
 		HealthBuffer = 950,
 		StunAnimations = { Default = "EnemyWretchAssassinOnHit" },
-		BlockRaiseDead = true,
 		BlockRespawnShrineUpgrade = true,
 		BlockCharm = true,
 		IgnoreSprintPhasingStasisStun = true,
+		SpellSummonDataOverrides = {
+			DeepInheritance = true,
+			-- So it doesn't start invisibly walking when no target exists
+			NoTargetWanderDistance = 0,
+		},
 		DefaultAIData = {
 			PreAttackEndFunctionName = _PLUGIN.guid .. "." .. "EnemyHandleInvisibleAttack",
 		},
@@ -1361,8 +1365,6 @@ local enemyModifications = {
 	},
 	WretchAssassinMinibossSuperElite = {
 		GenusName = "WretchAssassinMiniboss",
-		-- Still targets the player for some reason
-		BlockRaiseDead = true,
 		IgnoreSprintPhasingStasisStun = true,
 		DreamBiomeData = styxEnemyDreamBiomeData,
 	},

@@ -39,6 +39,10 @@ function mod.EnemyHandleInvisibleAttack(enemy, weaponAIData, args)
 		SetThingProperty({ DestinationId = enemy.ObjectId, Property = "StopsProjectiles", Value = true })
 		enemy.SkipInvulnerableOnHitPresentation = false
 		game.wait(game.CalcEnemyWait(enemy, weaponAIData.InvisibilityFadeInDuration), enemy.AIThreadName)
+		-- Removing the health bar stops the heart without clearing Charm
+		if not enemy.UseBossHealthBar and enemy.ActiveEffects and enemy.ActiveEffects.Charm then
+			game.EffectApplyPresentation(enemy, game.EffectData.Charm, { Victim = enemy, EffectName = "Charm" })
+		end
 		for _, effectName in ipairs(bloodTriadEffectNames) do
 			if enemy.ActiveEffects and enemy.ActiveEffects[effectName] then
 				game.UpdateEffectStacks(enemy, effectName)
@@ -58,7 +62,7 @@ function mod.EnemyInvisibility(enemy, weaponAIData, args)
 	enemy.LastInvisibilityTime = enemy.LastInvisibilityTime or 0
 
 	if game._worldTime - enemy.LastInvisibilityTime >= weaponAIData.InvisibilityInterval then
-		ClearEffect({ Id = enemy.ObjectId, All = true, ExcludeNames = bloodTriadEffectNames })
+		ClearEffect({ Id = enemy.ObjectId, All = true, ExcludeNames = game.CombineTables(bloodTriadEffectNames, { "Charm" }) })
 		for _, effectName in ipairs(bloodTriadEffectNames) do
 			local effectData = game.EffectData[effectName]
 			local displayAnchorId = effectData and enemy.CreatedDisplayAnchors and
