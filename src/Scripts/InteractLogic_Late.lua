@@ -3,10 +3,10 @@ modutil.mod.Path.Context.Wrap.Static("AttemptRerollDoor", function(rerollRun, do
 		-- Styx miniboss/ShrineChallenge doors upgrade base rewards
 		-- Vanilla's exclusion uses the upgraded ChosenRewardType, which doesn't match the base reward pool
 		-- Reverse-map each door's upgraded reward to its base version so ChooseRoomReward properly excludes it
-		if run and run.ModsNikkelMHadesBiomesIsModdedRun and room and room.UseOptionalOverrides and room.RewardConsumableOverrideMap then
+		if run and run.ModsNikkelMHadesBiomesIsModdedRun then
 			for _, offeredDoor in pairs(game.MapState.OfferedExitDoors) do
-				if offeredDoor.Room ~= nil and offeredDoor.Room.UseOptionalOverrides and offeredDoor.Room.ChosenRewardType ~= nil then
-					for baseReward, upgradedReward in pairs(room.RewardConsumableOverrideMap) do
+				if offeredDoor.Room ~= nil and offeredDoor.Room.UseOptionalOverrides and offeredDoor.Room.RewardConsumableOverrideMap and offeredDoor.Room.ChosenRewardType ~= nil then
+					for baseReward, upgradedReward in pairs(offeredDoor.Room.RewardConsumableOverrideMap) do
 						if upgradedReward == offeredDoor.Room.ChosenRewardType then
 							table.insert(previouslyChosenRewards,
 								{ RewardType = baseReward, ForceLootName = offeredDoor.Room.ForceLootName })
@@ -15,7 +15,7 @@ modutil.mod.Path.Context.Wrap.Static("AttemptRerollDoor", function(rerollRun, do
 					end
 					-- Also exclude the base version of the original reward (before any rerolls)
 					if offeredDoor.Room.OriginalChosenRewardType then
-						for baseReward, upgradedReward in pairs(room.RewardConsumableOverrideMap) do
+						for baseReward, upgradedReward in pairs(offeredDoor.Room.RewardConsumableOverrideMap) do
 							if upgradedReward == offeredDoor.Room.OriginalChosenRewardType then
 								table.insert(previouslyChosenRewards,
 									{ RewardType = baseReward, ForceLootName = offeredDoor.Room.ForceLootName })

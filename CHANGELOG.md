@@ -126,6 +126,7 @@ Other fixes and improvements:
 - Fixed: Charmed or resurrected enemies aren't poisoned by poison traps in Styx.
 - Fixed: "Fire Away" does not destroy some enemy projectiles that should be destroyable.
 - Fixed: If no Hex is owned yet, entering Styx may offer one as both an item in the shop and a reward on a door, causing you to own two Hexes when picking both.
+- Fixed: Rerolling a non-miniboss door in Styx may roll it to a reward that already exists on a miniboss door.
 - Fixed: Hades' portrait does not show during some of his taunt voicelines, e.g. after boss fights or Erebus encounters.
 - Fixed: Goddess Mode does not reduce enemy health in Zagreus' Journey regions during Dream Dives.
 - Fixed: Enemies have unexpectedly continuously higher and higher health and armour multipliers than expected during Endless Dream Dives after the twelfth region through the Dream Dive Tweaks mod.
