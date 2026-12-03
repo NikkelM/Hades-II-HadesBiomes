@@ -313,6 +313,7 @@ local function on_ready()
 			DebugLogScriptImportProgress("GUI SJSON")
 
 			import "Game/Animations/Enemy_1Base_VFX.sjson.lua"
+			import "Game/Animations/Melinoe_Apollo_VFX.sjson.lua"
 			import "Game/Animations/Melinoe_Spell_VFX.sjson.lua"
 			import "Game/Animations/Melinoe_Zeus_VFX.sjson.lua"
 			import "Game/Animations/Obstacle_Asphodel_VFX.sjson.lua"

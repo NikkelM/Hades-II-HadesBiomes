@@ -13,3 +13,6 @@ game.WeaponEffectData.ModsNikkelMHadesBiomesAttackSuperLowGrip = {
 		HaltOnEnd = true,
 	},
 }
+
+game.EffectData.BlindEffect.StopVfxes = game.CombineTables(game.EffectData.BlindEffect.StopVfxes or {},
+	mod.ApolloBlindDebuffStopVfxes)

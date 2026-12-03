@@ -1467,6 +1467,22 @@ mod.HadesCodexTextNameMappings = {
 	CodexData_Megaera_01 = "ModsNikkelMHadesBiomes_CodexData_Megaera_01",
 }
 
+-- Since Apollo's VFX has elements both on head- and ground-level, we can't do this like we do for Blitz
+mod.ApolloBlindDebuffFxOffsets = {
+	20, 40, 50, 80, 85, 90, 100, 110, 120, 130, 140, 145, 160, 170, 200, 240, 320,
+}
+mod.ApolloBlindDebuffBaseOffsetZ = 70
+mod.ApolloBlindDebuffFxNamesByOffset = {}
+mod.ApolloBlindDebuffHeadVfxNamesByOffset = {}
+mod.ApolloBlindDebuffStopVfxes = {}
+for _, offsetZ in ipairs(mod.ApolloBlindDebuffFxOffsets) do
+	mod.ApolloBlindDebuffFxNamesByOffset[offsetZ] = "ModsNikkelMHadesBiomesApolloBlindDebuffFx" .. offsetZ
+	mod.ApolloBlindDebuffHeadVfxNamesByOffset[offsetZ] = "ModsNikkelMHadesBiomesApolloBlindDebuffHeadFx" .. offsetZ
+
+	table.insert(mod.ApolloBlindDebuffStopVfxes, mod.ApolloBlindDebuffFxNamesByOffset[offsetZ])
+	table.insert(mod.ApolloBlindDebuffStopVfxes, mod.ApolloBlindDebuffHeadVfxNamesByOffset[offsetZ])
+end
+
 -- Which VFX types need custom Z-Offset for H1 enemies
 mod.HeadMarkerEffectVfxes = {
 	-- Blitz
