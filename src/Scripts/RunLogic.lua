@@ -8,13 +8,6 @@ modutil.mod.Path.Wrap("RunStateInit", function(base)
 	game.CurrentRun.SupportAINames = game.CurrentRun.SupportAINames or {}
 	game.CurrentRun.CompletedStyxWings = game.CurrentRun.CompletedStyxWings or 0
 	game.CurrentRun.ThanatosSpawns = game.CurrentRun.ThanatosSpawns or 0
-
-	-- Only do this if we haven't done it yet for this global instance
-	-- This key is not included in the save file on purpose, so it will always be null when the game is started and a new global is instantiated
-	if game.ModsNikkelMHadesBiomesCompletedGlobalsModifications == nil then
-		mod.ApplyGlobalGameObjectModifications(game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun)
-		game.ModsNikkelMHadesBiomesCompletedGlobalsModifications = true
-	end
 end)
 
 -- Displays the biome's name as a banner at the top when entering the first room
@@ -50,9 +43,6 @@ modutil.mod.Path.Wrap("ChooseStartingRoom", function(base, currentRun, args)
 		game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun = false
 		currentRun.ModsNikkelMHadesBiomesIsModdedRun = false
 	end
-
-	-- Edge case: We also need to do these modifications for the first room of a run, as the IsModdedRun flag only gets set after RunStateInit is called
-	mod.ApplyGlobalGameObjectModifications(game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun)
 
 	return base(currentRun, args)
 end)

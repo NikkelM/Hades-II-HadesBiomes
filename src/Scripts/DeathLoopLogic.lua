@@ -44,8 +44,6 @@ end)
 
 -- This must be the same as the wraps for HubPostBountyLoad and HubPostDreamLoad
 modutil.mod.Path.Wrap("DeathAreaRoomTransition", function(base, source, args)
-	-- Reset the modified game objects when returning to the Crossroads
-	mod.ApplyGlobalGameObjectModifications(false)
 	-- Load the portraits package immediately for a less laggy transition when opening the run history screen
 	LoadPackages({ Name = "ModsNikkelMHadesBiomesPortraits" })
 	-- Load other textures such as incantation icons, screen backgrounds etc.
@@ -68,8 +66,6 @@ end)
 
 -- If returning from a Chaos Trial, this will be called instead of DeathAreaRoomTransition
 modutil.mod.Path.Wrap("HubPostBountyLoad", function(base, source, args)
-	-- Reset the modified game objects when returning to the Crossroads
-	mod.ApplyGlobalGameObjectModifications(false)
 	-- Load the portraits package immediately for a less laggy transition when opening the run history screen
 	LoadPackages({ Name = "ModsNikkelMHadesBiomesPortraits" })
 	-- Load other textures such as incantation icons, screen backgrounds etc.
@@ -92,8 +88,6 @@ end)
 
 -- If returning from a Dream Dive, this will be called instead of DeathAreaRoomTransition
 modutil.mod.Path.Wrap("HubPostDreamLoad", function(base, source, args)
-	-- Reset the modified game objects when returning to the Crossroads
-	mod.ApplyGlobalGameObjectModifications(false)
 	-- Load the portraits package immediately for a less laggy transition when opening the run history screen
 	LoadPackages({ Name = "ModsNikkelMHadesBiomesPortraits" })
 	-- Load other textures such as incantation icons, screen backgrounds etc.

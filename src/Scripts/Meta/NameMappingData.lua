@@ -1467,20 +1467,6 @@ mod.HadesCodexTextNameMappings = {
 	CodexData_Megaera_01 = "ModsNikkelMHadesBiomes_CodexData_Megaera_01",
 }
 
--- Mappings for various game object modifications that need to be applied when the run is started/ended
---[[
-	Format is, for example:
-	EffectData = {
-		DamageEchoEffect = {
-			Vfx = {
-				Default = "ZeusEchoDebuff",
-				Modded = "ModsNikkelMHadesBiomesZeusEchoDebuff",
-			},
-		},
-	},
-]]
-mod.ModdedGameObjectModifications = {}
-
 -- Which VFX types need custom Z-Offset for H1 enemies
 mod.HeadMarkerEffectVfxes = {
 	-- Blitz
