@@ -1491,6 +1491,8 @@ mod.HeadMarkerEffectVfxes = {
 	SorceryDebuffMoonLoopIn = true,
 	-- Ophis Venom
 	ModsNikkelMHadesBiomesSnakeVenomFx = true,
+	-- Harm for the Afflicted Green Aura (Medea)
+	MedeaPoisonDamage = true,
 }
 mod.DefaultModdedEnemyHeadVfxOffsetZ = 120
 

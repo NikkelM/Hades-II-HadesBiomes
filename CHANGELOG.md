@@ -120,6 +120,7 @@ Other fixes and improvements:
 - Fixed: Some enemies spawn looking a different direction than what their spawn animtion implies.
 - Fixed: Clones spawned by enemies with the "Cloner" perk do not die automatically when their parent dies.
 - Fixed: The visual effects for Apollo's Daze debuff are not placed correctly.
+- Fixed: The visual effect for Medea's "Harm for the Afflicted" is not placed correctly.
 - Fixed: A background ambience track in Elysium does not play.
 - Fixed: Gale burns a block when Melinoë is poisoned in Styx (or Elysium), instead of allowing it to happen as is the case with poison in the Polyphemus & Medea boss fight.
 - Fixed: Charmed or resurrected enemies aren't poisoned by poison traps in Styx.

@@ -36,3 +36,16 @@ modutil.mod.Path.Context.Wrap.Static("CheckSprintPhasingCollision", function(ori
 		return base(args)
 	end)
 end)
+
+modutil.mod.Path.Context.Wrap.Static("CheckNewStatusDamage", function(victim, functionArgs, triggerArgs)
+	modutil.mod.Path.Wrap("CreateAnimation", function(base, args)
+		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun then
+			local enemy = game.ActiveEnemies[args.DestinationId]
+			if enemy and enemy.ModsNikkelMHadesBiomesIsModdedEnemy and not enemy.ModsNikkelMHadesBiomesOriginalHadesTwoEnemy then
+				args.OffsetZ = mod.GetModdedEnemyEffectVfxOffsetZ(enemy, args.Name) or 0
+			end
+		end
+
+		return base(args)
+	end)
+end)
