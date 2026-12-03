@@ -2,12 +2,11 @@ modutil.mod.Path.Wrap("EffectApplyPresentation", function(base, victim, effectDa
 	if effectData == nil then
 		return base(victim, effectData, args)
 	elseif game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and victim.ModsNikkelMHadesBiomesIsModdedEnemy and not victim.ModsNikkelMHadesBiomesOriginalHadesTwoEnemy then
-		if effectData.Vfx == "ApolloBlindDebuffFx" then
-			local offsetZ = victim.ModsNikkelMHadesBiomesEffectVfxOffsetZ or mod.DefaultModdedEnemyHeadVfxOffsetZ
-			local vfxName = mod.ApolloBlindDebuffFxNamesByOffset[offsetZ] or mod.ApolloBlindDebuffFxNamesByOffset[100]
-
+		if args.EffectName == "BlindEffect" then
 			local moddedEffectData = game.ShallowCopyTable(effectData)
-			moddedEffectData.Vfx = vfxName
+			moddedEffectData.Vfx = mod.ApolloBlindDebuffFxNamesByOffset
+					[victim.ModsNikkelMHadesBiomesEffectVfxOffsetZ or mod.DefaultModdedEnemyHeadVfxOffsetZ] or
+					mod.ApolloBlindDebuffFxNamesByOffset[100]
 
 			return base(victim, moddedEffectData, args)
 		end

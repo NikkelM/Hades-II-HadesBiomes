@@ -1,4 +1,4 @@
-modutil.mod.Path.Context.Wrap.Static("ChillApplyPresentation", function(origVictim, origVictimId )
+modutil.mod.Path.Context.Wrap.Static("ChillApplyPresentation", function(origVictim, origVictimId)
 	modutil.mod.Path.Wrap("SetColor", function(base, args)
 		local victim = modutil.mod.Locals.Stacked(3).victim
 		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and victim and victim.ModsNikkelMHadesBiomesIsModdedEnemy and not victim.ModsNikkelMHadesBiomesOriginalHadesTwoEnemy then
@@ -72,6 +72,22 @@ modutil.mod.Path.Context.Wrap.Static("StasisPresentation", function(origVictim)
 		local victim = modutil.mod.Locals.Stacked(3).victim
 		if args.Property == "AddColor" and game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and victim and victim.ModsNikkelMHadesBiomesIsModdedEnemy and not victim.ModsNikkelMHadesBiomesOriginalHadesTwoEnemy then
 			return
+		end
+
+		return base(args)
+	end)
+end)
+
+modutil.mod.Path.Context.Wrap.Static("RecreateEffectVfx", function(enemy)
+	modutil.mod.Path.Wrap("CreateAnimation", function(base, args)
+		if game.CurrentRun.ModsNikkelMHadesBiomesIsModdedRun and args.Name == "ApolloBlindDebuffFx" then
+			local currentEnemy = game.ActiveEnemies[args.DestinationId]
+			if currentEnemy and currentEnemy.ModsNikkelMHadesBiomesIsModdedEnemy and not currentEnemy.ModsNikkelMHadesBiomesOriginalHadesTwoEnemy then
+				args.Name = mod.ApolloBlindDebuffFxNamesByOffset
+						[currentEnemy.ModsNikkelMHadesBiomesEffectVfxOffsetZ or mod.DefaultModdedEnemyHeadVfxOffsetZ] or
+						mod.ApolloBlindDebuffFxNamesByOffset[100]
+				args.OffsetZ = nil
+			end
 		end
 
 		return base(args)

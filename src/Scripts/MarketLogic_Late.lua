@@ -42,7 +42,7 @@ modutil.mod.Path.Context.Wrap.Static("OpenMarketScreen", function(marketScreenAr
 	end)
 end)
 
-modutil.mod.Path.Context.Wrap.Static("HandleMarketPurchase", function()
+modutil.mod.Path.Context.Wrap.Static("HandleMarketPurchase", function(screen, button)
 	modutil.mod.Path.Wrap("ModifyTextBox", function(base, args)
 		-- Switch back to the resource key the player just interacted with before showing the backup key
 		if mod.ActiveTradeCostResourceKey ~= nil and args.Id == mod.ActiveTradeResourceButtonId then
