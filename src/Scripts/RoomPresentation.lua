@@ -321,9 +321,81 @@ modutil.mod.Path.Wrap("DeathPresentation", function(base, currentRun, killer, ar
 	end
 end)
 
+-- Reimplementation of game.RoomEntranceDrop, but with the drop impact decal and game.RoomOpeningUIDelay() call
 function mod.RoomEntranceDropRoomOpening(currentRun, currentRoom, args)
-	game.RoomEntranceDrop(currentRun, currentRoom, args)
+	AddInputBlock({ Name = "RoomEntrancePortal" })
+
+	args = args or {}
+
+	local dropShadow = SpawnObstacle({
+		Name = "DrownedChambersEntranceShadowFade",
+		DestinationId = currentRoom
+				.HeroEndPoint,
+		OffsetY = -12,
+		OffsetX = 0
+	})
+	SetAlpha({ Id = dropShadow, Fraction = 0.2, Duration = 0.01 })
+	SetScale({ Id = dropShadow, Fraction = 0.02, Duration = 0.01 })
+
+	if args.Sound ~= nil then
+		PlaySound({ Name = args.Sound, Id = game.CurrentRun.Hero.ObjectId })
+	end
+
+	game.wait(0.03)
+	SetAlpha({ Id = dropShadow, Fraction = 0.80, Duration = 0.8 })
+	SetScale({ Id = dropShadow, Fraction = 0.10, Duration = 0.8 })
+
+	if currentRoom.HeroEndPoint ~= nil then
+		AngleTowardTarget({ Id = currentRun.Hero.ObjectId, DestinationId = currentRoom.HeroEndPoint })
+		Teleport({ Id = currentRun.Hero.ObjectId, DestinationId = currentRoom.HeroEndPoint })
+	end
+	LockCamera({ Id = currentRun.Hero.ObjectId, Duration = 0, OffsetY = -150 })
+	AdjustZLocation({ Id = currentRun.Hero.ObjectId, Distance = 1800, Duration = 0.0 })
+	PanCamera({ Id = currentRun.Hero.ObjectId, Duration = 1.2, EaseIn = 0, Retarget = true })
+	if args.StartZoomFraction then
+		FocusCamera({ Fraction = args.StartZoomFraction, Duration = 0.01 })
+	end
+	game.wait(0.03)
+	if args.StartZoomFraction then
+		FocusCamera({ Fraction = currentRun.CurrentRoom.ZoomFraction, Duration = args.ZoomDuration, ZoomType = "Ease" })
+	end
+
+	ApplyUpwardForce({ Id = currentRun.Hero.ObjectId, Speed = -100 })
+	FadeIn({ Duration = 0.0 })
+	game.FullScreenFadeInAnimation("RoomTransitionOut_Down")
+	SetAnimation({ Name = "Melinoe_Drop_Exit_End", DestinationId = game.CurrentRun.Hero.ObjectId })
+
+	game.wait(0.3)
+
+	SetAlpha({ Id = currentRun.Hero.ObjectId, Fraction = 1.0, Duration = 1.0 })
+
+	game.wait(0.03)
+
+	game.thread(game.PlayVoiceLines, currentRoom.Encounter.EnterVoiceLines or currentRoom.EnterVoiceLines, true)
+	game.thread(game.PlayVoiceLines, game.GlobalVoiceLines[currentRoom.EnterGlobalVoiceLines], true)
+
+	game.wait(0.33)
+	SetAnimation({
+		Name = args.LandingAnimation or "Melinoe_Drop_Entrance_Fire",
+		DestinationId = game.CurrentRun.Hero.ObjectId
+	})
+	SetAlpha({ Id = dropShadow, Fraction = 0, Duration = 0.03 })
+	ShakeScreen({ Speed = 150, Distance = 6, Duration = 0.15, FalloffSpeed = 500, Angle = 90 })
+	game.thread(game.DoRumble, { { ScreenPreWait = 0.02, Fraction = 0.18, Duration = 0.8 }, })
+	PlaySound({ Name = "/Leftovers/SFX/BallLand", Id = game.CurrentRun.Hero.ObjectId })
+	PlaySound({ Name = "/Leftovers/SFX/FootstepsWheatHeavy2", Id = game.CurrentRun.Hero.ObjectId })
+	PlaySound({ Name = "/Leftovers/SFX/FootstepsWheatHeavy2", Id = game.CurrentRun.Hero.ObjectId, Delay = 0.2 })
+	CreateAnimation({ Name = "DustPuffBNoDecal", DestinationId = game.CurrentRun.Hero.ObjectId })
+	-- Custom Start
+	CreateAnimation({ Name = "RubbleFallImpactDecal", DestinationId = game.CurrentRun.Hero.ObjectId })
+	-- Custom End
+	RemoveInputBlock({ Name = "RoomEntrancePortal" })
+
+	game.wait(args.IntroHoldDuration or 0)
+
+	-- Custom Start
 	game.thread(game.RoomOpeningUIDelay)
+	-- Custom End
 end
 
 modutil.mod.Path.Wrap("GatherRoomPresentationObjects", function(base, currentRun, currentRoom)
