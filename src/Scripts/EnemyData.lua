@@ -1438,7 +1438,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.95 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.5 } },
 			[2] = { DataOverrides = { HealthMultiplier = 1.63 }, AddOutgoingDamageModifier = { PlayerMultiplier = 2.3 } },
 			[3] = { DataOverrides = { HealthMultiplier = 3.36, SpeedMultiplier = 1.1 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
-			[4] = { DataOverrides = { HealthMultiplier = 5.8, SpeedMultiplier = 1.25 }, AddOutgoingDamageModifier = { PlayerMultiplier = 4.7 } },
+			[4] = { DataOverrides = { HealthMultiplier = 5.5, SpeedMultiplier = 1.15 }, AddOutgoingDamageModifier = { PlayerMultiplier = 4.7 } },
 		},
 		SubtitleColor = game.Color.MegVoice,
 		RunHistoryKilledByName = "NPC_FurySister_01",
@@ -1544,7 +1544,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.95 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.5 } },
 			[2] = { DataOverrides = { HealthMultiplier = 1.63 }, AddOutgoingDamageModifier = { PlayerMultiplier = 2.3 } },
 			[3] = { DataOverrides = { HealthMultiplier = 3.36, SpeedMultiplier = 1.1 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
-			[4] = { DataOverrides = { HealthMultiplier = 5.8, SpeedMultiplier = 1.25 }, AddOutgoingDamageModifier = { PlayerMultiplier = 4.7 } },
+			[4] = { DataOverrides = { HealthMultiplier = 5.5, SpeedMultiplier = 1.15 }, AddOutgoingDamageModifier = { PlayerMultiplier = 4.7 } },
 		},
 		SubtitleColor = game.Color.AlectoVoice,
 		-- Gets overwritten by the Harpy value if not set
@@ -1639,7 +1639,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.95 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.5 } },
 			[2] = { DataOverrides = { HealthMultiplier = 1.63 }, AddOutgoingDamageModifier = { PlayerMultiplier = 2.3 } },
 			[3] = { DataOverrides = { HealthMultiplier = 3.36, SpeedMultiplier = 1.1 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
-			[4] = { DataOverrides = { HealthMultiplier = 5.8, SpeedMultiplier = 1.2 }, AddOutgoingDamageModifier = { PlayerMultiplier = 4.7 } },
+			[4] = { DataOverrides = { HealthMultiplier = 5.5, SpeedMultiplier = 1.1 }, AddOutgoingDamageModifier = { PlayerMultiplier = 4.7 } },
 		},
 		SubtitleColor = game.Color.TisiphoneVoice,
 		RunHistoryKilledByName = "Harpy3",
@@ -2180,7 +2180,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.37 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.1 } },
 			[2] = { DataOverrides = { HealthMultiplier = 0.68 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.5 } },
 			[3] = { DataOverrides = { HealthMultiplier = 1.44, SpeedMultiplier = 1.15 }, AddOutgoingDamageModifier = { PlayerMultiplier = 2.4 } },
-			[4] = { DataOverrides = { HealthMultiplier = 2.7, SpeedMultiplier = 1.25 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
+			[4] = { DataOverrides = { HealthMultiplier = 2.55, SpeedMultiplier = 1.2 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
 		},
 		AltHealthBarTextIds = {
 			-- Lernie rename (non-Dream Run only)
@@ -2300,7 +2300,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.6 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.1 } },
 			[2] = { DataOverrides = { HealthMultiplier = 1.0 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.5 } },
 			[3] = { DataOverrides = { HealthMultiplier = 1.8, SpeedMultiplier = 1.15 }, AddOutgoingDamageModifier = { PlayerMultiplier = 2.4 } },
-			[4] = { DataOverrides = { HealthMultiplier = 2.7, SpeedMultiplier = 1.25 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
+			[4] = { DataOverrides = { HealthMultiplier = 2.55, SpeedMultiplier = 1.2 }, AddOutgoingDamageModifier = { PlayerMultiplier = 3.5 } },
 		},
 		-- To unify all Hydra heads under the same "Damage Taken" entry
 		GenusName = "HydraHeadImmortal",
@@ -2802,7 +2802,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.26 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.55 } },
 			[2] = { DataOverrides = { HealthMultiplier = 0.46 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.8 } },
 			[3] = { DataOverrides = { HealthMultiplier = 1.0 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.3 } },
-			[4] = { DataOverrides = { HealthMultiplier = 1.8 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.8 } },
+			[4] = { DataOverrides = { HealthMultiplier = 1.7 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.8 } },
 		},
 		SubtitleColor = game.Color.MinotaurVoice,
 		AIStages = {
@@ -2980,7 +2980,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.26 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.55 } },
 			[2] = { DataOverrides = { HealthMultiplier = 0.46 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.8 } },
 			[3] = { DataOverrides = { HealthMultiplier = 1.0 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.3 } },
-			[4] = { DataOverrides = { HealthMultiplier = 1.8 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.8 } },
+			[4] = { DataOverrides = { HealthMultiplier = 1.7 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.8 } },
 		},
 		SubtitleColor = game.Color.TheseusVoice,
 		LowHealthVoiceLines = {
@@ -3405,7 +3405,7 @@ local enemyModifications = {
 			[1] = { DataOverrides = { HealthMultiplier = 0.24, HealingMultiplier = 0.24 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.35 } },
 			[2] = { DataOverrides = { HealthMultiplier = 0.36, HealingMultiplier = 0.36 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.6 } },
 			[3] = { DataOverrides = { HealthMultiplier = 0.82, HealingMultiplier = 0.82 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.95 } },
-			[4] = { DataOverrides = { HealthMultiplier = 1.35 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.4 } },
+			[4] = { DataOverrides = { HealthMultiplier = 1.3 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.4 } },
 		},
 		SetupEvents = {
 			{
@@ -3416,7 +3416,7 @@ local enemyModifications = {
 						[1] = { DataOverrides = { HealthMultiplier = 0.2, HealingMultiplier = 0.2 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.35 } },
 						[2] = { DataOverrides = { HealthMultiplier = 0.3, HealingMultiplier = 0.3 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.6 } },
 						[3] = { DataOverrides = { HealthMultiplier = 0.68, HealingMultiplier = 0.68 }, AddOutgoingDamageModifier = { PlayerMultiplier = 0.95 } },
-						[4] = { DataOverrides = { HealthMultiplier = 1.13 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.4 } },
+						[4] = { DataOverrides = { HealthMultiplier = 1.1 }, AddOutgoingDamageModifier = { PlayerMultiplier = 1.4 } },
 					},
 				},
 				GameStateRequirements = {
