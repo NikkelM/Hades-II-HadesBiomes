@@ -228,9 +228,12 @@ function mod.AddNarrativeDataEntries(newTextLines, narrativeDataKey, textLineTyp
 			-- This will prevent using the Chaos effects on boon pickup, which would double up
 			data.ModsNikkelMHadesBiomesIsModdedTrialUpgradeTextLine = true
 		end
-		if isWorldNpc and data.PreEventFunctionName == "BoonInteractPresentation" then
-			data.PreEventFunctionName = "AngleNPCToHero"
-			data.PreEventFunctionArgs = nil
+		if isWorldNpc then
+			if data.PreEventFunctionName == "BoonInteractPresentation" then
+				data.PreEventFunctionName = "AngleNPCToHero"
+				data.PreEventFunctionArgs = nil
+			end
+			data.UseableOffSource = true
 		end
 
 		local ownerIsEnemyData = game.LootData[narrativeDataKey] == nil
