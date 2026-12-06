@@ -120,6 +120,7 @@ Other fixes and improvements:
 - Fixed: Some enemies using a specific animation type do not flash white right before their attacks.
 - Fixed: Some enemies spawn looking a different direction than what their spawn animtion implies.
 - Fixed: Clones spawned by enemies with the "Cloner" perk do not die automatically when their parent dies.
+- Fixed: During the boss kill presentation, some visual effects may linger frozen instead of slowly fading out.
 - Fixed: The visual effects for Apollo's Daze debuff are not placed correctly.
 - Fixed: The visual effect for Medea's "Harm for the Afflicted" is not placed correctly.
 - Fixed: A background ambience track in Elysium does not play.

@@ -233,7 +233,7 @@ function mod.HarpyKillPresentation(unit, args)
 	end
 	game.SetMusicSection(10, game.MusicId)
 
-	SetThingProperty({ Property = "ElapsedTimeMultiplier", Value = 0.0, DataValue = false, DestinationId = killerId })
+	SetThingProperty({ Property = "ElapsedTimeMultiplier", Value = 0.0, IgnoreAnimations = true, DataValue = false, DestinationId = killerId })
 	SetThingProperty({ Property = "Grip", Value = 99999, DestinationId = victimId })
 	game.thread(game.VictimDeathHold, victimId, 0.02, 0.5)
 	if deathPanSettings.FlashRed then
