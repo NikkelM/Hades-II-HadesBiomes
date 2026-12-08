@@ -120,8 +120,8 @@ end
 ---`VoiceBankMappings`: Voicebank mapping to load modded voicebanks with vanilla loads
 ---`CueMappings`: Cue prefix mapping, applied to `/VO/<Find>` -> `/VO/<ReplaceWith>`
 ---`PortraitMappings`: Mappings of Cue prefixes to Portrait names
----`DummyCues`: A random cue from this table is played when the loot is picked up, in place of an actual voiced dialogue
----`DummyVoiceBank`: Loaded for `DummyCues`, and required whenever that is set
+---`DummyCues`: `Melinoe` cues for openers with `UsePlayerSource = true`, `Npc` cues otherwise
+---`DummyVoiceBank`: Bank to load for `DummyCues.Npc`, required when that pool is set
 ---`IgnoreDuplicates`: Skips the duplicates check. Only use for tables where you knowingly add duplicates
 ---`StripProperties`: A list of property keys within each TextLineSet that should be set to nil
 ---`SkipModdedRunRequirement`: Prevents adding the `CurrentRun.ModsNikkelMHadesBiomesIsModdedRun` requirement to the given textLines
@@ -143,10 +143,8 @@ function mod.AddNarrativeDataEntries(newTextLines, narrativeDataKey, textLineTyp
 		mod.DebugPrint("A required parameter is missing!", 1)
 		return
 	end
-	if dummyCues ~= nil and dummyVoiceBank == nil then
-		mod.DebugPrint(
-			"args.DummyCues is set but args.DummyVoiceBank is nil, both must be set to use a dummy cue! For " ..
-			narrativeDataKey ", " .. textLineType, 1)
+	if dummyCues ~= nil and dummyCues.Npc ~= nil and not dummyVoiceBank then
+		mod.DebugPrint("Missing DummyVoiceBank for NPC cues in " .. narrativeDataKey, 1)
 		return
 	end
 
@@ -257,22 +255,24 @@ function mod.AddNarrativeDataEntries(newTextLines, narrativeDataKey, textLineTyp
 			data[stripProperty] = nil
 		end
 
-		local insertedDummyCue = not dummyCues
-		for _, line in ipairs(data) do
-			if not insertedDummyCue and not line.UserPlayerSource then
-				if line.PreLineThreadedFunctionName ~= nil then
-					mod.DebugPrint("Text line " .. key .. " already has PreLineThreadedFunctionName set, skipping dummy Cue", 4)
-				else
-					-- Sound that is played after pickup for textlines without actual voiced dialogue
-					line.PreLineThreadedFunctionName = _PLUGIN.guid .. "." .. "PlayDummyLootPickupCue"
-					line.PreLineThreadedFunctionArgs = {
-						DummyCues = dummyCues,
-						DummyVoiceBank = dummyVoiceBank,
+		if dummyCues ~= nil then
+			if data[1].PreLineThreadedFunctionName ~= nil then
+				mod.DebugPrint("Text line " .. key .. " already has PreLineThreadedFunctionName set, skipping dummy Cue", 4)
+			else
+				local usePlayerSource = data[1].UsePlayerSource == true
+				local speakerCues = dummyCues[usePlayerSource and "Melinoe" or "Npc"]
+				if speakerCues ~= nil then
+					data[1].PreLineThreadedFunctionName = _PLUGIN.guid .. "." .. "PlayDummyLootPickupCue"
+					data[1].PreLineThreadedFunctionArgs = {
+						DummyCues = speakerCues,
+						DummyVoiceBank = not usePlayerSource and dummyVoiceBank or nil,
+						UsePlayerSource = usePlayerSource,
 					}
 				end
-				insertedDummyCue = true
 			end
+		end
 
+		for _, line in ipairs(data) do
 			-- Update portraits, cues and formatting
 			applyLineMappings(line, cueMappings, portraitMappings)
 
@@ -324,7 +324,8 @@ function mod.PlayDummyLootPickupCue(source, args)
 		LoadVoiceBank({ Names = { args.DummyVoiceBank }, IgnoreAssert = true })
 	end
 
-	PlaySound({ Name = game.GetRandomValue(args.DummyCues), Id = source.ObjectId })
+	local sourceId = args.UsePlayerSource and game.CurrentRun.Hero.ObjectId or source.ObjectId
+	PlaySound({ Name = game.GetRandomValue(args.DummyCues), Id = sourceId })
 end
 
 -- #region Hermes-delivered voicelines

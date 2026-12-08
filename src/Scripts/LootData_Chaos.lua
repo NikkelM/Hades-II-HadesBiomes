@@ -2562,7 +2562,7 @@ mod.AddNarrativeDataEntries(newModdedInteractTextLines, "TrialUpgrade", "Interac
 		VoiceBankMappings = { Chaos = { "Modsnikkelmhadesbiomeschaos", "ZagreusField" } },
 		CueMappings = { Chaos_ = "Modsnikkelmhadesbiomeschaos_" },
 		PortraitMappings = { Modsnikkelmhadesbiomescustomchaos_ = "ModsNikkelMHadesBiomes_Portrait_Chaos_Default_01" },
-		DummyCues = { "/VO/ChaosKeepsake_0280" },
+		DummyCues = { Npc = { "/VO/ChaosKeepsake_0280" } },
 		DummyVoiceBank = "ChaosKeepsake",
 	}
 )

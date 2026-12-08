@@ -18,6 +18,7 @@
 
 Other fixes and improvements:
 - Picking up a boon from Hermes while in a Zagreus' Journey run may now have him deliver a message from the first game's Dionysus to you (as Dionysus cannot be encountered during Zagreus' Journey runs), allowing you to experience his storyline.
+- Speak to Odysseus about some of the new experiences in the Nightmare Realm.
 - Added all resources that can be found during Zagreus' Journey runs to the Wretched Broker to allow trading them for the equivalent resources from Hades II (they will show after completing any new run).
 - You can now gift Bouldy during Dream Dives to keep believing in each other.
 - You can now salute Bouldy to honour his gracefulness and presence.
