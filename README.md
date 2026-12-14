@@ -42,7 +42,7 @@ It is highly recommended that you complete the main story of the first Hades gam
 - Discover and overcome the challenge of fighting all of the original game's enemies and bosses using Melinoë's unique abilities and weapons.
 - Relive Zagreus' story by escaping to the Surface, forging bonds with your brother's old friends and benefactors, and speaking with the Fury Sisters, the Champions of Elysium, [REDACTED] himself, and many more.
 - Recruit a **new animal familiar** to aid you on your journey - both in the Nightmare Realm and on Melinoë's own quest to the Underworld and Surface.
-- Unlock **ten** of the original game's keepsakes and companions by forging relationships with Sisyphus, Eurydice, Patroclus, Orpheus, Megaera and Thanatos through the [Shared Keepsake Port](https://thunderstore.io/c/hades-ii/p/zannc/SharedKeepsakePort/) mod integration (automatically installed with this mod).
+- Unlock **twelve** of the original game's keepsakes and companions by forging relationships with Sisyphus, Eurydice, Patroclus, Orpheus, Achilles, Megaera and Thanatos through the [Shared Keepsake Port](https://thunderstore.io/c/hades-ii/p/zannc/SharedKeepsakePort/) mod integration (automatically installed with this mod).
 - Receive a multitude of **entirely new boons** and effects offered to you by Sisyphus, Eurydice, Patroclus... and other familiar faces that you will now be able to meet along the way!
 - Discover and perform **20+** new incantations to unlock gameplay features and progress story events in Zagreus' Journey (use the mod config if you want to immediately unlock all of them).
 - Discover and complete **45+** new Minor Prophecies at the Fated List.
