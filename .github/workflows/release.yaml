@@ -54,6 +54,11 @@ jobs:
         run: |
           sed -i 's#](\(\./\)\?${{ inputs.image-folder-name }}/#](https://github.com/${{ github.event.repository.owner.login }}/${{ github.event.repository.name }}/raw/${{ github.event.repository.default_branch }}/${{ inputs.image-folder-name }}/#g' README.md
 
+      - name: Create Package Release notes
+        run: |
+          sed -n '/^<!--Thunderstore Release notes end marker-->$/q;p' CHANGELOG.md > CHANGELOG.release.md
+          printf '\n%s\n' 'Head on over to [GitHub](https://github.com/NikkelM/Hades-II-HadesBiomes/blob/main/CHANGELOG.md) to view the full list of changes.' >> CHANGELOG.release.md
+
       - name: Install Thunderstore CLI
         run: dotnet tool install -g tcli
 

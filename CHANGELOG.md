@@ -558,6 +558,8 @@ Other fixes and improvements:
 - Fixed: Entering certain rooms in the Fields of Mourning incorrectly shows the location banner animation.
 - Compatibility: The mod now exposes `IsValidInstallation` to denote to other mods if Zagreus' Journey is installed successfully. Mods can use this through `mods["NikkelM-Zagreus_Journey"].IsValidInstallation`.
 
+<!--Thunderstore Release notes end marker-->
+
 ## v0.7.4
 
 ### Patch Highlights:
