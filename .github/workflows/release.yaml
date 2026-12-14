@@ -16,7 +16,7 @@ on:
         type: boolean
         default: true
       is-github-release-only-run:
-        description: "Release to GitHub only (do not upload to Thunderstore). Do not tick Dry-run for this to work"
+        description: "Release to GitHub only (do not upload to Thunderstore or Nexus Mods). Do not tick Dry-run for this to work"
         type: boolean
         default: true
 
@@ -128,13 +128,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish package to Thunderstore
+        id: thunderstore
         if: ${{ !inputs.is-dry-run && !inputs.is-github-release-only-run }}
         env:
           TCLI_AUTH_TOKEN: ${{ secrets.TCLI_AUTH_TOKEN }}
         run: tcli publish --file ${{ env.artifact-path }}
 
       - name: Publish package to Nexus Mods
-        if: ${{ !inputs.is-dry-run && !inputs.is-github-release-only-run }}
+        if: ${{ !cancelled() && (steps.thunderstore.outcome == 'success' || steps.thunderstore.outcome == 'failure') }}
         uses: Nexus-Mods/upload-action@c96019556046053aa26044b44396cd38929daf23 # v1.0.0-beta.10
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
