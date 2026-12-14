@@ -26,7 +26,7 @@ Other fixes and improvements:
 - Melinoë will now react to entering the Fury's boss chambers.
 - Melinoë will now react to overlooking Asphodel and Elysium in the first rooms of those regions.
 - Hades will now taunt you if you die during a Survival or Erebus encounter.
-- Added a new wing-end combat room to Styx.
+- Added a new wing-end combat room to Styx (never seen before!).
 - You can now only meet one new story NPC/character per run.
 - Hermes will no longer deliver dialogues from Athena.
 - The mod's Codex category is now only unlocked after having the required conversation with Achilles.
