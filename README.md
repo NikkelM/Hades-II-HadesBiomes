@@ -75,6 +75,9 @@ Some other mods additionally integrate with _Zagreus' Journey_ to provide additi
 
 ![Installation](./img/Readme/InstallationAsphodel.png)
 
+It is recommended that you back up your save files before using any mods.
+Save files are located at `C:\Users\<username>\Saved Games\Hades II`.
+
 You _must_ have **Hades** installed on your system at all times when playing with this mod.
 
 To install the mod, follow these simple steps:
