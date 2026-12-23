@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.1
+
+<!--Releasenotes start-->
+### Patch Highlights:
+
+Other fixes and improvements:
+- Fixed: The description text for the "Divided by Death" minor prophecy is missing.
+<!--Releasenotes end-->
+
 ## v2.0.0
 
 <!--Releasenotes start-->

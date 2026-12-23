@@ -899,6 +899,7 @@ mod.HadesHelpTextCopyKeys = {
 	-- #region QuestData/Minor Prophecies/Unlocks
 	UnknownCondition_Meet = true,
 	MainSubPlotComplete = true,
+	MyrmidonReunionQuestComplete = true,
 	SisyphusQuestItem = true,
 	AchillesPatroclusQuestItem = true,
 	OrpheusUnlockItem = true,
