@@ -57,7 +57,7 @@ local tentCosmetics = {
 			-- el = "Wall-Scroll, Theseus",
 			en = "Wall-Scroll, Theseus",
 			-- "<Type> <Name>", e.g. "Vela escarlata"
-			-- es = "Wall-Scroll, Theseus",
+			es = "Póster de Teseo",
 			fr = "Affiche de Thésée",
 			-- "<Type> <Name>", e.g. "Cero Vermiglio"
 			-- it = "Wall-Scroll, Theseus",
@@ -87,8 +87,8 @@ local tentCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Portrays the Champion of Elysium and passionate rival of your brother.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Portrays the Champion of Elysium and passionate rival of your brother.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Portrays the Champion of Elysium and passionate rival of your brother.",
+			 es =
+			"{$Keywords.CosmeticAltAdd}: Retrato del Campeón del Elíseo y acérrimo rival de tu hermano.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Représente le Champion de l'Élysée et l'ardent rival de votre frère.",
 			-- it =
@@ -119,8 +119,8 @@ local tentCosmetics = {
 			-- "Bonded with the Bull of Minos Asterius, his foe-turned-friend, the shades of Elysium now cheer for his victories, save one, who has always supported your brother.",
 			en =
 			"Bonded with the Bull of Minos Asterius, his foe-turned-friend, the shades of Elysium now cheer for his victories, save one, who has always supported your brother.",
-			-- es =
-			-- "Bonded with the Bull of Minos Asterius, his foe-turned-friend, the shades of Elysium now cheer for his victories, save one, who has always supported your brother.",
+			es =
+			"Vinculado al Toro de Minos Asterión, su enemigo convertido en aliado, las sombras del Elíseo celebran ahora sus victorias. Excepto una, que siempre ha estado del lado de tu hermano.",
 			fr =
 			"Lié au Taureau de Minos Astérion, son ennemi devenu ami, il voit désormais les ombres de l'Élysée acclamer ses victoires, à l'exception d'une seule, qui a toujours soutenu votre frère.",
 			-- it =
@@ -185,7 +185,7 @@ local tentCosmetics = {
 			-- de = "Wall-Scroll, Aphrodite",
 			-- el = "Wall-Scroll, Aphrodite",
 			en = "Wall-Scroll, Aphrodite",
-			-- es = "Wall-Scroll, Aphrodite",
+			es = "Póster de Afrodita",
 			fr = "Affiche d'Aphrodite",
 			-- it = "Wall-Scroll, Aphrodite",
 			-- ja = "Wall-Scroll, Aphrodite",
@@ -205,8 +205,8 @@ local tentCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Portrays the Goddess of Love, Beauty, and certainly not least of all, Passion.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Portrays the Goddess of Love, Beauty, and certainly not least of all, Passion.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Portrays the Goddess of Love, Beauty, and certainly not least of all, Passion.",
+			es =
+			"{$Keywords.CosmeticAltAdd}: Retrato de la Diosa del Amor, Belleza, y no menos importante, Pasión.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Représente la déesse de l'Amour, de la Beauté et, non des moindres, de la Passion.",
 			-- it =
@@ -237,8 +237,8 @@ local tentCosmetics = {
 			-- "Amongst the many hardships imposed by your task, this scroll serves as a reminder that love can be found even in the darkest of places.",
 			en =
 			"Amongst the many hardships imposed by your task, this scroll serves as a reminder that love can be found even in the darkest of places.",
-			-- es =
-			-- "Amongst the many hardships imposed by your task, this scroll serves as a reminder that love can be found even in the darkest of places.",
+			es =
+			"Entre las tantas dificultades impuestas por tu tarea, este póster te recuerda que el amor se puede encontrar incluso en los lugares más sombríos.",
 			fr =
 			"Parmi les nombreuses épreuves qu'impose votre tâche, cette bannière rappelle que l'amour peut se trouver jusque dans les lieux les plus sombres.",
 			-- it =
@@ -287,7 +287,7 @@ local tentCosmetics = {
 		Name = {
 			-- de = "Wall-Scroll, Gigaros Display Case",
 			-- el = "Wall-Scroll, Gigaros Display Case",
-			en = "Wall-Scroll, Gigaros Display Case",
+			en = "Vitrina colgante de Gigaros",
 			-- es = "Wall-Scroll, Gigaros Display Case",
 			-- fr = "Wall-Scroll, Gigaros Display Case",
 			-- it = "Wall-Scroll, Gigaros Display Case",
@@ -305,7 +305,7 @@ local tentCosmetics = {
 			-- de = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			-- el = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			en = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
-			-- es = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
+			es = "{$Keywords.CosmeticAltAdd}: Gigaros, La poderoda lanza empuñada por el Señor Hades y ahora su hijo Zagreo.",
 			-- fr = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			-- it = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			-- ja = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
@@ -328,8 +328,8 @@ local tentCosmetics = {
 			-- "This specific version of the spear was recovered by the Princess of the Dead from another, darker timeline, where her brother Zagreus passed it to her.",
 			en =
 			"This specific version of the spear was recovered by the Princess of the Dead from another, darker timeline, where her brother Zagreus passed it to her.",
-			-- es =
-			-- "This specific version of the spear was recovered by the Princess of the Dead from another, darker timeline, where her brother Zagreus passed it to her.",
+			es =
+			"Esta versión de la lanza fue recuperada por la Princesa de los Muertos de otra linea de tiempo mucho más oscura, donde su hermano Zagreo se la pasó a ella.",
 			-- fr =
 			-- "This specific version of the spear was recovered by the Princess of the Dead from another, darker timeline, where her brother Zagreus passed it to her.",
 			-- it =
@@ -387,7 +387,7 @@ local tentCosmetics = {
 			-- de = "Table, Hellish",
 			-- el = "Table, Hellish",
 			en = "Table, Hellish",
-			-- es = "Table, Hellish",
+			es = "Mesa Infernal",
 			fr = "Table Infernale",
 			-- it = "Table, Hellish",
 			-- ja = "Table, Hellish",
@@ -407,8 +407,8 @@ local tentCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Warm to the touch surface, with an unsteady pattern set within a deep red frame.",
 			en =
 			"{$Keywords.CosmeticSwap}: Warm to the touch surface, with an unsteady pattern set within a deep red frame.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Warm to the touch surface, with an unsteady pattern set within a deep red frame.",
+			es =
+			"{$Keywords.CosmeticSwap}: Cálida al toque, con un patrón irregular enmarcado en un rojo intenso.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Surface tiède au toucher, parcourue d'un motif irrégulier serti dans un cadre rouge profond.",
 			-- it =
@@ -439,8 +439,8 @@ local tentCosmetics = {
 			-- "Where this table once stood has been lost to time, but the uneven pattern etched into its surface seems to want to break free from its confines.",
 			en =
 			"Where this table once stood has been lost to time, but the uneven pattern etched into its surface seems to want to break free from its confines.",
-			-- es =
-			-- "Where this table once stood has been lost to time, but the uneven pattern etched into its surface seems to want to break free from its confines.",
+			es =
+			"El lugar donde antaño estaba esta mesa se a perdido en el tiempo, pero el patrón irregular marcado en su superficie parece querer escapar de sus confines.",
 			fr =
 			"Le lieu où se dressait jadis cette table s'est perdu dans le temps, mais le motif irrégulier gravé dans sa surface semble vouloir s'échapper de son cadre.",
 			-- it =
@@ -487,7 +487,7 @@ local tentCosmetics = {
 			-- de = "Table, Serpentine",
 			-- el = "Table, Serpentine",
 			en = "Table, Serpentine",
-			-- es = "Table, Serpentine",
+			es = "Mesa Serpentina",
 			fr = "Table Serpentine",
 			-- it = "Table, Serpentine",
 			-- ja = "Table, Serpentine",
@@ -507,8 +507,8 @@ local tentCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Coiled surface, the pattern on this table seems to re-arrange itself each time you look at it.",
 			en =
 			"{$Keywords.CosmeticSwap}: Coiled surface, the pattern on this table seems to re-arrange itself each time you look at it.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Coiled surface, the pattern on this table seems to re-arrange itself each time you look at it.",
+			es =
+			"{$Keywords.CosmeticSwap}: De superficie enrollada, el patrón de esta mesa parece reorganizarse solo cada vez que lo ves.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Enroulé sur lui-même, le motif de cette table semble se réagencer chaque fois que vous la regardez.",
 			-- it =
@@ -539,8 +539,8 @@ local tentCosmetics = {
 			-- "At night, when the surrounding forest is still, it can sometimes seem as though a faint hissing can be heard from this table.",
 			en =
 			"At night, when the surrounding forest is still, it can sometimes seem as though a faint hissing can be heard from this table.",
-			-- es =
-			-- "At night, when the surrounding forest is still, it can sometimes seem as though a faint hissing can be heard from this table.",
+			es =
+			"Por la noche, cuando los alrededores del bosque estan quietos, a veces puede parecer que se escuchan un leve siseo desde la mesa.",
 			fr =
 			"La nuit, quand la forêt alentour s'apaise, il semble parfois qu'un léger sifflement s'échappe de cette table.",
 			-- it =
@@ -589,7 +589,7 @@ local tentCosmetics = {
 			-- de = "Candle, Tartarus",
 			-- el = "Candle, Tartarus",
 			en = "Candle, Tartarus",
-			-- es = "Candle, Tartarus",
+			es = "Vela Tartaria",
 			fr = "Bougie Tartarienne",
 			-- it = "Candle, Tartarus",
 			-- ja = "Candle, Tartarus",
@@ -609,8 +609,8 @@ local tentCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Poured from aged wax and set within a holder of dark, green stone.",
 			en =
 			"{$Keywords.CosmeticSwap}: Poured from aged wax and set within a holder of dark, green stone.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Poured from aged wax and set within a holder of dark, green stone.",
+			es =
+			"{$Keywords.CosmeticSwap}: Creada con cera rancia y colocada dentro de un soporte de piedra verde oscuro..",
 			fr =
 			"{$Keywords.CosmeticSwap} : Coulée dans une cire ancienne et fichée dans un support de pierre sombre et verdâtre.",
 			-- it =
@@ -641,8 +641,8 @@ local tentCosmetics = {
 			-- "Before the Titan Chronos took hold of Tartarus, its sheer endless chambers were illuminated by countless candles such as this one, spreading their eerie green glow.",
 			en =
 			"Before the Titan Chronos took hold of Tartarus, its sheer endless chambers were illuminated by countless candles such as this one, spreading their eerie green glow.",
-			-- es =
-			-- "Before the Titan Chronos took hold of Tartarus, its sheer endless chambers were illuminated by countless candles such as this one, spreading their eerie green glow.",
+			es =
+			"Antes de que el Titán Cronos se Apoderara del Tártaro, sus interminables cámaras eran iluminadas por incontables velas como esta, iluminando con una inquietante luz verde.",
 			fr =
 			"Avant que le Titan Chronos ne s'empare du Tartare, ses salles quasi infinies étaient éclairées par d'innombrables bougies comme celle-ci, répandant leur inquiétante lueur verte.",
 			-- it =
@@ -689,7 +689,7 @@ local tentCosmetics = {
 			-- de = "Candle, Elysian",
 			-- el = "Candle, Elysian",
 			en = "Candle, Elysian",
-			-- es = "Candle, Elysian",
+			es = "Vela Elísea",
 			fr = "Bougie Élyséenne",
 			-- it = "Candle, Elysian",
 			-- ja = "Candle, Elysian",
@@ -709,8 +709,8 @@ local tentCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Poured from the finest wax and scented with the sweetest fragrances of Elysium's gardens.",
 			en =
 			"{$Keywords.CosmeticSwap}: Poured from the finest wax and scented with the sweetest fragrances of Elysium's gardens.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Poured from the finest wax and scented with the sweetest fragrances of Elysium's gardens.",
+			es =
+			"{$Keywords.CosmeticSwap}: Creada con cera de calidad y perfumada con las fragancias más dulces de los jardines del Elíseo.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Coulée dans la plus fine des cires et parfumée des senteurs les plus douces des jardins de l'Élysée.",
 			-- it =
@@ -741,8 +741,8 @@ local tentCosmetics = {
 			-- "Listing all the different flowers and other ingredients used in the making of this candle would be a task to rival that of the Princess of the Underworld's own.",
 			en =
 			"Listing all the different flowers and other ingredients used in the making of this candle would be a task to rival that of the Princess of the Underworld's own.",
-			-- es =
-			-- "Listing all the different flowers and other ingredients used in the making of this candle would be a task to rival that of the Princess of the Underworld's own.",
+			es =
+			"Anotar todas las flores e ingredientes utilizados para hacer esta vela sería una tarea tan grande como la de la Princesa del Inframundo.",
 			fr =
 			"Énumérer toutes les fleurs et autres ingrédients ayant servi à la fabrication de cette bougie serait une tâche digne de rivaliser avec celle de la Princesse des Enfers.",
 			-- it =
