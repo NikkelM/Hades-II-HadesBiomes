@@ -49,8 +49,6 @@ end
 -- #endregion
 
 sjson.hook(animationsFile, function(data)
-	mod.RunInstallStep("Melinoe_Apollo_VFX")
-
 	local sjsonLoads = mod.TryLoadCachedSjsonFile("sjsonLoads.sjson") or {}
 	sjsonLoads["Melinoe_Apollo_VFX"] = true
 	mod.SaveCachedSjsonFile("sjsonLoads.sjson", sjsonLoads)

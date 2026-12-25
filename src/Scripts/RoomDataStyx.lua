@@ -712,7 +712,6 @@ local roomReplacements = {
 				RequiredMinDoorsClosedRoom = "D_Hub",
 				{ Cue = "/VO/Melinoe_1102",      Text = "Finally..." },
 				{ Cue = "/VO/MelinoeField_0427", Text = "Finally." },
-				{ Cue = "/VO/MelinoeField_0211", Text = "...Finally." },
 				{ Cue = "/VO/Melinoe_5709",      Text = "At last..." },
 				{ Cue = "/VO/MelinoeField_0212", Text = "...At last." },
 				{ Cue = "/VO/MelinoeField_0425", Text = "At last." },

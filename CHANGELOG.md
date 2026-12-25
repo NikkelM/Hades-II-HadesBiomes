@@ -6,6 +6,7 @@
 ### Patch Highlights:
 
 Other fixes and improvements:
+- Added a few additional reaction voicelines after Melinoë drinks from the Styx fountain.
 - Fixed: The description text for the "Divided by Death" minor prophecy is missing.
 <!--Releasenotes end-->
 
