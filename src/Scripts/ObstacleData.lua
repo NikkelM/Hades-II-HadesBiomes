@@ -104,6 +104,12 @@ local obstacleModifications = {
 	HealthFountainElysium = {
 		InheritFrom = { "HealthFountain" },
 		HealingSpentAnimation = "HealthFountainEmptyElysium",
+		HealFraction = 0.40,
+		-- Hades II's fountain upgrades replace the heal fraction instead of adding to it
+		SetupEvents = game.DeepMergeTables(game.ObstacleData.HealthFountain.SetupEvents, {
+			[1] = { Args = { HealFraction = 0.50 } },
+			[2] = { Args = { HealFraction = 0.60 } },
+		}),
 	},
 	ElysiumRubble04 = {
 		DeathFx = "RubbleFall",
