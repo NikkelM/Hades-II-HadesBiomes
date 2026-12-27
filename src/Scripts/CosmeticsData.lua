@@ -88,7 +88,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticAltAdd}: Portrays the Champion of Elysium and passionate rival of your brother.",
 			 es =
-			"{$Keywords.CosmeticAltAdd}: Retrato del Campeón del Elíseo y acérrimo rival de tu hermano.",
+			"{$Keywords.CosmeticAltAdd}. Retrato del Campeón del Elíseo y acérrimo rival de tu hermano.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Représente le Champion de l'Élysée et l'ardent rival de votre frère.",
 			-- it =
@@ -206,7 +206,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticAltAdd}: Portrays the Goddess of Love, Beauty, and certainly not least of all, Passion.",
 			es =
-			"{$Keywords.CosmeticAltAdd}: Retrato de la Diosa del Amor, Belleza, y no menos importante, Pasión.",
+			"{$Keywords.CosmeticAltAdd}. Retrato de la Diosa del Amor, Belleza, y no menos importante, Pasión.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Représente la déesse de l'Amour, de la Beauté et, non des moindres, de la Passion.",
 			-- it =
@@ -305,7 +305,7 @@ local tentCosmetics = {
 			-- de = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			-- el = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			en = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
-			es = "{$Keywords.CosmeticAltAdd}: Gigaros, La poderoda lanza empuñada por el Señor Hades y ahora su hijo Zagreo.",
+			es = "{$Keywords.CosmeticAltAdd}. Gigaros, La poderoda lanza empuñada por el Señor Hades y ahora su hijo Zagreo.",
 			-- fr = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			-- it = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
 			-- ja = "{$Keywords.CosmeticAltAdd}: Gigaros, the powerful spear wielded by Lord Hades and later his son Zagreus.",
@@ -408,7 +408,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Warm to the touch surface, with an unsteady pattern set within a deep red frame.",
 			es =
-			"{$Keywords.CosmeticSwap}: Cálida al toque, con un patrón irregular enmarcado en un rojo intenso.",
+			"{$Keywords.CosmeticSwap}. Cálida al toque, con un patrón irregular enmarcado en un rojo intenso.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Surface tiède au toucher, parcourue d'un motif irrégulier serti dans un cadre rouge profond.",
 			-- it =
@@ -508,7 +508,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Coiled surface, the pattern on this table seems to re-arrange itself each time you look at it.",
 			es =
-			"{$Keywords.CosmeticSwap}: De superficie enrollada, el patrón de esta mesa parece reorganizarse solo cada vez que lo ves.",
+			"{$Keywords.CosmeticSwap}. De superficie enrollada, el patrón de esta mesa parece reorganizarse solo cada vez que lo ves.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Enroulé sur lui-même, le motif de cette table semble se réagencer chaque fois que vous la regardez.",
 			-- it =
@@ -610,7 +610,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Poured from aged wax and set within a holder of dark, green stone.",
 			es =
-			"{$Keywords.CosmeticSwap}: Creada con cera rancia y colocada dentro de un soporte de piedra verde oscuro..",
+			"{$Keywords.CosmeticSwap}. Creada con cera rancia y colocada dentro de un soporte de piedra verde oscuro..",
 			fr =
 			"{$Keywords.CosmeticSwap} : Coulée dans une cire ancienne et fichée dans un support de pierre sombre et verdâtre.",
 			-- it =
@@ -710,7 +710,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Poured from the finest wax and scented with the sweetest fragrances of Elysium's gardens.",
 			es =
-			"{$Keywords.CosmeticSwap}: Creada con cera de calidad y perfumada con las fragancias más dulces de los jardines del Elíseo.",
+			"{$Keywords.CosmeticSwap}. Creada con cera de calidad y perfumada con las fragancias más dulces de los jardines del Elíseo.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Coulée dans la plus fine des cires et parfumée des senteurs les plus douces des jardins de l'Élysée.",
 			-- it =
@@ -823,7 +823,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Ornate and cushioned, with a familiar and soothing smell.",
 			es =
-			"{$Keywords.CosmeticSwap}: Ornamentado y acolchado, con un aroma familiar y reconfortante.",
+			"{$Keywords.CosmeticSwap}. Ornamentado y acolchado, con un aroma familiar y reconfortante.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Ornée et moelleuse, dégageant une odeur familière et apaisante.",
 			-- it =
@@ -928,7 +928,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Deep crimson and weathered, this bedding has a special place in your heart.",
 			es =
-			"{$Keywords.CosmeticSwap}: Desgastada y de un profundo carmesí, estas sábanas poseen un lugar especial en tu corazon.",
+			"{$Keywords.CosmeticSwap}. Desgastada y de un profundo carmesí, estas sábanas poseen un lugar especial en tu corazon.",
 			fr =
 			"{$Keywords.CosmeticSwap} : D'un rouge foncé et patiné, cette literie occupe une place particulière dans votre cœur.",
 			-- it =
@@ -1033,7 +1033,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Subdued and yet elegant, with subtle motifs of your extended family.",
 			es =
-			"{$Keywords.CosmeticSwap}: Calida pero elegante, con recordatorios sutiles de tus parientes lejanos.",
+			"{$Keywords.CosmeticSwap}. Calida pero elegante, con recordatorios sutiles de tus parientes lejanos.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Sobre et pourtant élégante, ornée de motifs discrets à l'effigie de votre famille éloignée.",
 			-- it =
@@ -1138,7 +1138,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Sturdy and swift, and heavily inspired by a particular type of foe.",
 			es =
-			"{$Keywords.CosmeticSwap}: robusta y ligera, y fuertemente inspirada en un particular tipo de enemigo.",
+			"{$Keywords.CosmeticSwap}. robusta y ligera, y fuertemente inspirada en un particular tipo de enemigo.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Robuste et véloce, largement inspirée d'un certain type d'ennemi.",
 			-- it =
@@ -1269,7 +1269,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Offers seemingly endless storage space with a moody touch.",
 			es =
-			"{$Keywords.CosmeticSwap}: Ofrece un espacio aparentemente ilimitado con un toque malhumorado.",
+			"{$Keywords.CosmeticSwap}. Ofrece un espacio aparentemente ilimitado con un toque malhumorado.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Offrent un espace de rangement quasi infini, avec une touche de mélancolie.",
 			-- it =
@@ -1352,7 +1352,7 @@ local tentCosmetics = {
 			-- de = "Shelving, Royal",
 			-- el = "Shelving, Royal",
 			en = "Shelving, Royal",
-			es = "Estante reál",
+			es = "Estante real",
 			fr = "Étagère Royale",
 			-- it = "Shelving, Royal",
 			-- ja = "Shelving, Royal",
@@ -1373,7 +1373,7 @@ local tentCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Offers deep storage space with an intimidating touch.",
 			es =
-			"{$Keywords.CosmeticSwap}: Una solución de almacenaje amplia con un toque intimidante.",
+			"{$Keywords.CosmeticSwap}. Una solución de almacenaje amplia con un toque intimidante.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Offrent un vaste espace de rangement, avec une touche intimidante.",
 			-- it =
@@ -1486,7 +1486,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticAltAdd}: A fear-invoking scroll set on a standard before the great {#BoldFormatGraftDark}Tree of Life{#Prev}.",
 			es =
-			"{$Keywords.CosmeticAltAdd}: Un pergamino que infunde temor, colocado sobre un estandarte que cuelga del gran {#BoldFormatGraftDark}Árbol de la Vida{#Prev}.",
+			"{$Keywords.CosmeticAltAdd}. Un pergamino que infunde temor, colocado sobre un estandarte que cuelga del gran {#BoldFormatGraftDark}Árbol de la Vida{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un parchemin inspirant la crainte, dressé sur un étendard devant le grand {#BoldFormatGraftDark}Arbre de Vie{#Prev}.",
 			-- it =
@@ -1593,7 +1593,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticAltAdd}: A gift from the heavens, set on a standard before the great {#BoldFormatGraftDark}Tree of Life{#Prev}.",
 			es =
-			"{$Keywords.CosmeticAltAdd}: Un regalo de los cielos, colocado sobre un estandarte que cuelga del gran {#BoldFormatGraftDark}Árbol de la Vida{#Prev}.",
+			"{$Keywords.CosmeticAltAdd}. Un regalo de los cielos, colocado sobre un estandarte que cuelga del gran {#BoldFormatGraftDark}Árbol de la Vida{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un présent des cieux, dressé sur un étendard devant le grand {#BoldFormatGraftDark}Arbre de Vie{#Prev}.",
 			-- it =
@@ -1700,7 +1700,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticAltAdd}: A show of strength and determination, set on a standard before the great {#BoldFormatGraftDark}Tree of Life{#Prev}.",
 			es =
-			"{$Keywords.CosmeticAltAdd}: Una prueba de fuerza y determinación, colocado sobre un estandarte que cuelga del gran {#BoldFormatGraftDark}Árbol de la Vida{#Prev}.",
+			"{$Keywords.CosmeticAltAdd}. Una prueba de fuerza y determinación, colocado sobre un estandarte que cuelga del gran {#BoldFormatGraftDark}Árbol de la Vida{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Une démonstration de force et de détermination, dressée sur un étendard devant le grand {#BoldFormatGraftDark}Arbre de Vie{#Prev}.",
 			-- it =
@@ -1816,7 +1816,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Awe-inspiring monoliths that stand tall to either side of the {#BoldFormatGraftDark}Cauldron{#Prev}.",
 			es =
-			"{$Keywords.CosmeticSwap}: Monolitos imponentes erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
+			"{$Keywords.CosmeticSwap}. Monolitos imponentes erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des monolithes impressionnants qui se dressent de part et d'autre du {#BoldFormatGraftDark}Chaudron{#Prev}.",
 			-- it =
@@ -1921,7 +1921,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Ancient monoliths that stand tall to either side of the {#BoldFormatGraftDark}Cauldron{#Prev}.",
 			es =
-			"{$Keywords.CosmeticSwap}: Monolitos ancestrales erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
+			"{$Keywords.CosmeticSwap}. Monolitos ancestrales erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : D'anciens monolithes qui se dressent de part et d'autre du {#BoldFormatGraftDark}Chaudron{#Prev}.",
 			-- it =
@@ -2026,7 +2026,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Constraining monoliths that stand tall to either side of the {#BoldFormatGraftDark}Cauldron{#Prev}.",
 			es =
-			"{$Keywords.CosmeticSwap}: Monolitos opresivos erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
+			"{$Keywords.CosmeticSwap}. Monolitos opresivos erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des monolithes oppressants qui se dressent de part et d'autre du {#BoldFormatGraftDark}Chaudron{#Prev}.",
 			-- it =
@@ -2127,7 +2127,7 @@ local mainHubAreaCosmetics = {
 			en =
 			"{$Keywords.CosmeticSwap}: Improvised monoliths that stand tall to either side of the {#BoldFormatGraftDark}Cauldron{#Prev}.",
 			es =
-			"{$Keywords.CosmeticSwap}: Monolitos improvisados erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
+			"{$Keywords.CosmeticSwap}. Monolitos improvisados erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des monolithes improvisés qui se dressent de part et d'autre du {#BoldFormatGraftDark}Chaudron{#Prev}.",
 			-- it =
@@ -2231,8 +2231,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Impossible monoliths that stand tall to either side of the {#BoldFormatGraftDark}Cauldron{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Impossible monoliths that stand tall to either side of the {#BoldFormatGraftDark}Cauldron{#Prev}.",
-			-- es =
-			"{$Keywords.CosmeticSwap}: Monolitos imposibles erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Monolitos imposibles erigidos a los lados del {#BoldFormatGraftDark}Caldero{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : D'impossibles monolithes qui se dressent de part et d'autre du {#BoldFormatGraftDark}Chaudron{#Prev}.",
 			-- it =
@@ -2320,7 +2320,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Rug, Ancient",
 			-- el = "Rug, Ancient",
 			en = "Rug, Ancient",
-			-- es = "Rug, Ancient",
+			es = "Alfombra Antigua",
 			fr = "Tapis Antique",
 			-- it = "Rug, Ancient",
 			-- ja = "Rug, Ancient",
@@ -2340,8 +2340,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: A time-worn piece, near to where {$Keywords.CharOdysseus} typically resides.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: A time-worn piece, near to where {$Keywords.CharOdysseus} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: A time-worn piece, near to where {$Keywords.CharOdysseus} typically resides.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Un tapiz viejo y desgastado. Se coloca en las inmediaciones de {$Keywords.CharOdysseus}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Une pièce usée par le temps, près de l'endroit où {$Keywords.CharOdysseus} se tient habituellement.",
 			-- it =
@@ -2372,8 +2372,8 @@ local mainHubAreaCosmetics = {
 			-- "This storied rug is rumoured to have once belonged to Sisyphus, the Founder and King of the City of Ephyra, which has since fallen into ruin at the hands of the Titan of Time.",
 			en =
 			"This storied rug is rumoured to have once belonged to Sisyphus, the Founder and King of the City of Ephyra, which has since fallen into ruin at the hands of the Titan of Time.",
-			-- es =
-			-- "This storied rug is rumoured to have once belonged to Sisyphus, the Founder and King of the City of Ephyra, which has since fallen into ruin at the hands of the Titan of Time.",
+			es =
+			"Se dice que esta histórica alfombra le perteneció una vez a Sísifo, el fundador y rey de la Ciudad de Éfira, la cual ha caido en la ruina a manos del Titán del Tiempo.",
 			fr =
 			"Ce tapis chargé d'histoire aurait jadis appartenu à Sisyphe, fondateur et roi de la cité d'Éphyre, depuis tombée en ruine par la main du Titan du Temps.",
 			-- it =
@@ -2420,7 +2420,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Rug, Heroic",
 			-- el = "Rug, Heroic",
 			en = "Rug, Heroic",
-			-- es = "Rug, Heroic",
+			es = "Alfombra Heroica",
 			fr = "Tapis Héroïque",
 			-- it = "Rug, Heroic",
 			-- ja = "Rug, Heroic",
@@ -2440,8 +2440,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: A piece that has seen many spectacles, near to where {$Keywords.CharOdysseus} typically resides.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: A piece that has seen many spectacles, near to where {$Keywords.CharOdysseus} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: A piece that has seen many spectacles, near to where {$Keywords.CharOdysseus} typically resides.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Un tapiz que ha presenciado muchos espectáculos. Se coloca en las inmediaciones de {$Keywords.CharOdysseus}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Une pièce témoin de bien des exploits, près de l'endroit où {$Keywords.CharOdysseus} se tient habituellement.",
 			-- it =
@@ -2472,8 +2472,8 @@ local mainHubAreaCosmetics = {
 			-- "This rug emits an aura of valor and strength, and only permits the most worthy of shades to tread upon it.",
 			en =
 			"This rug emits an aura of valor and strength, and only permits the most worthy of shades to tread upon it.",
-			-- es =
-			-- "This rug emits an aura of valor and strength, and only permits the most worthy of shades to tread upon it.",
+			es =
+			"Esta alfombra emite un aura de valor y fuerza, y solo se les permite a las sombras más dignas pararse sobre ella.",
 			fr =
 			"Ce tapis dégage une aura de bravoure et de force, et ne permet qu'aux ombres les plus dignes de le fouler.",
 			-- it =
@@ -2528,7 +2528,7 @@ local mainHubAreaCosmetics = {
 			-- de = "War Table, Heroic",
 			-- el = "War Table, Heroic",
 			en = "War Table, Heroic",
-			-- es = "War Table, Heroic",
+			es = "Mesa de Guerra Heroica",
 			fr = "Table de guerre Héroïque",
 			-- it = "War Table, Heroic",
 			-- ja = "War Table, Heroic",
@@ -2548,8 +2548,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: To inspire heroic deeds, near to where {$Keywords.CharOdysseus} typically resides.",
 			en =
 			"{$Keywords.CosmeticSwap}: To inspire heroic deeds, near to where {$Keywords.CharOdysseus} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: To inspire heroic deeds, near to where {$Keywords.CharOdysseus} typically resides.",
+			es =
+			"{$Keywords.CosmeticSwap}. Para inspirar acciones heroicas. Se coloca en las inmediaciones de {$Keywords.CharOdysseus}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Pour inspirer les actes héroïques, près de l'endroit où {$Keywords.CharOdysseus} se tient habituellement.",
 			-- it =
@@ -2580,8 +2580,8 @@ local mainHubAreaCosmetics = {
 			-- "Odysseus is no stranger to the logistics of war, and knows well the value of a sturdy table upon which to plan one's campaigns.",
 			en =
 			"Odysseus is no stranger to the logistics of war, and knows well the value of a sturdy table upon which to plan one's campaigns.",
-			-- es =
-			-- "Odysseus is no stranger to the logistics of war, and knows well the value of a sturdy table upon which to plan one's campaigns.",
+			es =
+			"Odiseo esta familiarizado la logística de la guerra, y conoce bien la importancia de una mesa robusta sobre la cual planificar las propias campañas.",
 			fr =
 			"Ulysse n'est pas étranger à la logistique de la guerre, et connaît bien la valeur d'une table solide sur laquelle planifier ses campagnes.",
 			-- it =
@@ -2637,7 +2637,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Lanterns, Infernal",
 			-- el = "Lanterns, Infernal",
 			en = "Lanterns, Infernal",
-			-- es = "Lanterns, Infernal",
+			es = "Faroles Infernales",
 			fr = "Lanternes Infernales",
 			-- it = "Lanterns, Infernal",
 			-- ja = "Lanterns, Infernal",
@@ -2657,8 +2657,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Caged shades illuminate the Crossroads with a light born in Tartarus.",
 			en =
 			"{$Keywords.CosmeticSwap}: Caged shades illuminate the Crossroads with a light born in Tartarus.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Caged shades illuminate the Crossroads with a light born in Tartarus.",
+			es =
+			"{$Keywords.CosmeticSwap}. Lámparas con sombras enjauladas que iluminan Las Encrucijadas con una luz nacida en el Tártaro.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des ombres en cage éclairent la Croisée d'une lumière née au Tartare.",
 			-- it =
@@ -2689,8 +2689,8 @@ local mainHubAreaCosmetics = {
 			-- "Some skulls are so numb that they believe they can escape from Tartarus. It is unclear how these ones ended up in the Crossroads.",
 			en =
 			"Some skulls are so numb that they believe they can escape from Tartarus. It is unclear how these ones ended up in the Crossroads.",
-			-- es =
-			-- "Some skulls are so numb that they believe they can escape from Tartarus. It is unclear how these ones ended up in the Crossroads.",
+			es =
+			"Algunos craneos tienen la osadía de creer que pueden escapar del Tártaro. Es un misterio como estos acabaron en Las Encrucijadas.",
 			fr =
 			"Certains crânes sont si vides qu'ils croient pouvoir s'échapper du Tartare. On ignore comment ceux-ci ont atterri à la Croisée.",
 			-- it =
@@ -2751,7 +2751,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Lanterns, Gilded",
 			-- el = "Lanterns, Gilded",
 			en = "Lanterns, Gilded",
-			-- es = "Lanterns, Gilded",
+			es = "Faroles Dorados",
 			fr = "Lanternes Dorées",
 			-- it = "Lanterns, Gilded",
 			-- ja = "Lanterns, Gilded",
@@ -2771,8 +2771,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Slim glass tubes illuminate the Crossroads with a pulsing, purplish light.",
 			en =
 			"{$Keywords.CosmeticSwap}: Slim glass tubes illuminate the Crossroads with a pulsing, purplish light.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Slim glass tubes illuminate the Crossroads with a pulsing, purplish light.",
+			es =
+			"{$Keywords.CosmeticSwap}. Lámparas de cristal delgado que iluminan Las Encrucijadas con una pulsante luz violeta.",
 			fr =
 			"{$Keywords.CosmeticSwap} : De fins tubes de verre éclairent la Croisée d'une lumière violacée et pulsante.",
 			-- it =
@@ -2803,8 +2803,8 @@ local mainHubAreaCosmetics = {
 			-- "Though the Underworld is not as devoid of light as one might think, these lanterns seem to harness a light unlike any other.",
 			en =
 			"Though the Underworld is not as devoid of light as one might think, these lanterns seem to harness a light unlike any other.",
-			-- es =
-			-- "Though the Underworld is not as devoid of light as one might think, these lanterns seem to harness a light unlike any other.",
+			es =
+			"Aunque el Inframundo no esta tan falto de luz como uno podría creer, Estos faroles parecen emitir una luz distinta a cualquier otra.",
 			fr =
 			"Si les Enfers ne sont pas aussi dépourvus de lumière qu'on pourrait le croire, ces lanternes semblent exploiter une clarté sans pareille.",
 			-- it =
@@ -2859,7 +2859,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Cauldron, Infernal",
 			-- el = "Cauldron, Infernal",
 			en = "Cauldron, Infernal",
-			-- es = "Cauldron, Infernal",
+			es = "Caldero Infernal",
 			fr = "Chaudron Infernal",
 			-- it = "Cauldron, Infernal",
 			-- ja = "Cauldron, Infernal",
@@ -2879,8 +2879,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Forged within the searing heat of Asphodel, and adorned with deathly motifs.",
 			en =
 			"{$Keywords.CosmeticSwap}: Forged within the searing heat of Asphodel, and adorned with deathly motifs.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Forged within the searing heat of Asphodel, and adorned with deathly motifs.",
+			es =
+			"{$Keywords.CosmeticSwap}. Un recipiente Forjado con el calor abrasador de los Asfódelos, y adornado con un tema mortal.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Forgé dans la chaleur brûlante de l'Asphodèle et orné de motifs mortuaires.",
 			-- it =
@@ -2911,8 +2911,8 @@ local mainHubAreaCosmetics = {
 			-- "Some incantations are said to be most powerful when uttered in the presence of metals originating from the deepest pits of the underworld.",
 			en =
 			"Some incantations are said to be most powerful when uttered in the presence of metals originating from the deepest pits of the underworld.",
-			-- es =
-			-- "Some incantations are said to be most powerful when uttered in the presence of metals originating from the deepest pits of the underworld.",
+			es =
+			"Se dice que algunos encantamientos se vuelven más poderosos  al pronunciarse en presencia de metales provenientes de los abismos más profundos del Inframundo.",
 			fr =
 			"Certaines incantations seraient plus puissantes lorsqu'elles sont prononcées en présence de métaux venus des plus profonds abîmes des Enfers.",
 			-- it =
@@ -2977,7 +2977,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Cauldron, Infinite",
 			-- el = "Cauldron, Infinite",
 			en = "Cauldron, Infinite",
-			-- es = "Cauldron, Infinite",
+			es = "Caldero Infinito",
 			fr = "Chaudron Infini",
 			-- it = "Cauldron, Infinite",
 			-- ja = "Cauldron, Infinite",
@@ -2997,8 +2997,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Forged by unknown powers in the deep void of Chaos itself.",
 			en =
 			"{$Keywords.CosmeticSwap}: Forged by unknown powers in the deep void of Chaos itself.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Forged by unknown powers in the deep void of Chaos itself.",
+			es =
+			"{$Keywords.CosmeticSwap}. Un recipiente forjado con poderes desconocidos en el avismo del mismisimo Caos.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Forgé par des puissances inconnues dans le vide profond de Chaos lui-même.",
 			-- it =
@@ -3029,8 +3029,8 @@ local mainHubAreaCosmetics = {
 			-- "Everything was born from Chaos, and to it everything shall return. This cauldron is said to embody that very principle.",
 			en =
 			"Everything was born from Chaos, and to it everything shall return. This cauldron is said to embody that very principle.",
-			-- es =
-			-- "Everything was born from Chaos, and to it everything shall return. This cauldron is said to embody that very principle.",
+			es =
+			"Todo nació del Caos, y todo volverá a el. Este caldero es la representación de ello.",
 			fr =
 			"Tout est né de Chaos, et tout y retournera. Ce chaudron incarnerait ce principe même.",
 			-- it =
@@ -3102,7 +3102,7 @@ local mainHubAreaCosmetics = {
 			-- de = "Pillarets, Coned",
 			-- el = "Pillarets, Coned",
 			en = "Pillarets, Coned",
-			-- es = "Pillarets, Coned",
+			es = "Columnas Cónicas",
 			fr = "Petits Piliers Coniques",
 			-- it = "Pillarets, Coned",
 			-- ja = "Pillarets, Coned",
@@ -3122,8 +3122,8 @@ local mainHubAreaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Numerous nature-imitating columns encircling where {$Keywords.CharHypnos} typically resides.",
 			en =
 			"{$Keywords.CosmeticSwap}: Numerous nature-imitating columns encircling where {$Keywords.CharHypnos} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Numerous nature-imitating columns encircling where {$Keywords.CharHypnos} typically resides.",
+			es =
+			"{$Keywords.CosmeticSwap}. Un conjunto de seis monolitos que imitan la naturaleza. Se colocan en las inmediaciones de {$Keywords.CharHypnos}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : De nombreuses colonnes imitant la nature encerclent l'endroit où {$Keywords.CharHypnos} se tient habituellement.",
 			-- it =
@@ -3154,8 +3154,8 @@ local mainHubAreaCosmetics = {
 			-- "Trees are often associated with sleepiness and dreams by mortals, so it is only befitting that a symbol of theirs should stand watch here.",
 			en =
 			"Trees are often associated with sleepiness and dreams by mortals, so it is only befitting that a symbol of theirs should stand watch here.",
-			-- es =
-			-- "Trees are often associated with sleepiness and dreams by mortals, so it is only befitting that a symbol of theirs should stand watch here.",
+			es =
+			"Los mortales generalmente asocian los arboles con el descanso y los sueños, por lo que resulta muy apropiado que un símbolo suyo permanezca aquí haciendo guardia.",
 			fr =
 			"Les mortels associent souvent les arbres au sommeil et aux rêves, il est donc tout indiqué qu'un de leurs symboles monte la garde ici.",
 			-- it =
