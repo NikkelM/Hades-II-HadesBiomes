@@ -3213,7 +3213,7 @@ local tavernaCosmetics = {
 			-- de = "Benches, Infernal",
 			-- el = "Benches, Infernal",
 			en = "Benches, Infernal",
-			-- es = "Benches, Infernal",
+			es = "Bancos Infernales",
 			fr = "Banc Infernal",
 			-- it = "Benches, Infernal",
 			-- ja = "Benches, Infernal",
@@ -3233,8 +3233,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Lightly cushioned seating, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Lightly cushioned seating, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Lightly cushioned seating, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Asientos ligeramente acolchados. Se colocan en la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des sièges légèrement rembourrés, pour tous ceux de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3265,8 +3265,8 @@ local tavernaCosmetics = {
 			-- "Though the shades residing in the Crossroads don't need to sit anymore, some of them enjoy reminiscing of the old House of Hades when relaxing on these benches.",
 			en =
 			"Though the shades residing in the Crossroads don't need to sit anymore, some of them enjoy reminiscing of the old House of Hades when relaxing on these benches.",
-			-- es =
-			-- "Though the shades residing in the Crossroads don't need to sit anymore, some of them enjoy reminiscing of the old House of Hades when relaxing on these benches.",
+			es =
+			"A pesar de que las sombras que residen en Las Encrucijadas ya no necesitan sentarse, Algunas de ellas disfrutan recordar la antigua Morada de Hades sentandose en estos bancos.",
 			fr =
 			"Bien que les ombres résidant à la Croisée n'aient plus besoin de s'asseoir, certaines aiment se remémorer l'ancienne Maison d'Hadès en se détendant sur ces bancs.",
 			-- it =
@@ -3321,7 +3321,7 @@ local tavernaCosmetics = {
 			-- de = "Benches, Springtime",
 			-- el = "Benches, Springtime",
 			en = "Benches, Springtime",
-			-- es = "Benches, Springtime",
+			es = "Bancos Primaverales",
 			fr = "Banc Printanier",
 			-- it = "Benches, Springtime",
 			-- ja = "Benches, Springtime",
@@ -3341,8 +3341,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Neatly arranged individual seating, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Neatly arranged individual seating, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Neatly arranged individual seating, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Asientos individuales ordenados con cuidado. Se colocan en la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des sièges individuels soigneusement disposés, pour tous ceux de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3373,8 +3373,8 @@ local tavernaCosmetics = {
 			-- "Whilst the Underworld does not experience seasons as does the Surface, the Crossroads is in an inbetween state that allows those residing within them to enjoy the fresh smells it brings.",
 			en =
 			"Whilst the Underworld does not experience seasons as does the Surface, the Crossroads is in an inbetween state that allows those residing within them to enjoy the fresh smells it brings.",
-			-- es =
-			-- "Whilst the Underworld does not experience seasons as does the Surface, the Crossroads is in an inbetween state that allows those residing within them to enjoy the fresh smells it brings.",
+			es =
+			"Aunque el Inframundo no experimente las estaciones como lo hace la Superficie, Las Encrucijadas se encuentran en un punto medio que permite a quienes residen en ellos disfrutar de los aromas frescos que trae consigo.",
 			fr =
 			"Si les Enfers ne connaissent pas les saisons comme la Surface, la Croisée se trouve dans un entre-deux qui permet à ses habitants de profiter des senteurs fraîches qu'elles apportent.",
 			-- it =
@@ -3432,7 +3432,7 @@ local tavernaCosmetics = {
 			-- de = "Tables, Infernal",
 			-- el = "Tables, Infernal",
 			en = "Tables, Infernal",
-			-- es = "Tables, Infernal",
+			es = "Mesas Infernal",
 			fr = "Tables Infernales",
 			-- it = "Tables, Infernal",
 			-- ja = "Tables, Infernal",
@@ -3452,8 +3452,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Hewn from purest marble and adorned with deathly motifs, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Hewn from purest marble and adorned with deathly motifs, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Hewn from purest marble and adorned with deathly motifs, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Muebles fabricados en el mármol más puro y adornado con motivos mortales. Se colocan en la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Taillées dans le marbre le plus pur et ornées de motifs mortuaires, pour tous ceux de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3484,8 +3484,8 @@ local tavernaCosmetics = {
 			-- "There is no shortage of stone of any kind in the Underworld, and it is no surprise that furnishings from the House of Hades were made of the finest such materials.",
 			en =
 			"There is no shortage of stone of any kind in the Underworld, and it is no surprise that furnishings from the House of Hades were made of the finest such materials.",
-			-- es =
-			-- "There is no shortage of stone of any kind in the Underworld, and it is no surprise that furnishings from the House of Hades were made of the finest such materials.",
+			es =
+			"En el Inframundo no hay escasez de piedra de ningún tipo, y no es de extrañar que los muebles de la Morada de Hades estén hechos de los mejores materiales de ese tipo.",
 			fr =
 			"La pierre, sous toutes ses formes, ne manque pas aux Enfers, et il n'est guère surprenant que le mobilier de la Maison d'Hadès ait été fait des plus belles matières.",
 			-- it =
@@ -3540,7 +3540,7 @@ local tavernaCosmetics = {
 			-- de = "Tables, Springtime",
 			-- el = "Tables, Springtime",
 			en = "Tables, Springtime",
-			-- es = "Tables, Springtime",
+			es = "Mesas Primaverales",
 			fr = "Tables Printanières",
 			-- it = "Tables, Springtime",
 			-- ja = "Tables, Springtime",
@@ -3560,8 +3560,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Decorated with imagery of fruits and flowers, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Decorated with imagery of fruits and flowers, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Decorated with imagery of fruits and flowers, for all in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Adornadas con imágenes de frutas y flores. Se colocan en la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Décorées de motifs de fruits et de fleurs, pour tous ceux de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3592,8 +3592,8 @@ local tavernaCosmetics = {
 			-- "In the gloom atmosphere of the Crossroads and the Princess of the Underworld's task, these tables bring a touch of brightness and life to those who gather around them.",
 			en =
 			"In the gloom atmosphere of the Crossroads and the Princess of the Underworld's task, these tables bring a touch of brightness and life to those who gather around them.",
-			-- es =
-			-- "In the gloom atmosphere of the Crossroads and the Princess of the Underworld's task, these tables bring a touch of brightness and life to those who gather around them.",
+			es =
+			"En la atmósfera sombría de Las Encrucijadas y la tarea de la Princesa del Inframundo, estas mesas le dan un poco de claridad y vida a aquellos que se reunan alrededor de estas.",
 			fr =
 			"Dans l'atmosphère lugubre de la Croisée et de la tâche de la Princesse des Enfers, ces tables apportent une touche de clarté et de vie à ceux qui s'y rassemblent.",
 			-- it =
@@ -3650,7 +3650,7 @@ local tavernaCosmetics = {
 			-- de = "Cooking-Pot, Royal",
 			-- el = "Cooking-Pot, Royal",
 			en = "Cooking-Pot, Royal",
-			-- es = "Cooking-Pot, Royal",
+			es = "Olla Real",
 			fr = "Marmite Royale",
 			-- it = "Cooking-Pot, Royal",
 			-- ja = "Cooking-Pot, Royal",
@@ -3669,9 +3669,9 @@ local tavernaCosmetics = {
 			-- el =
 			-- "{$Keywords.CosmeticSwap}: Well-crafted heat-conducting receptacle, in the middle of the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
-			"{$Keywords.CosmeticSwap}: Well-crafted heat-conducting receptacle, in the middle of the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Well-crafted heat-conducting receptacle, in the middle of the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			"{$Keywords.CosmeticSwap}. Well-crafted heat-conducting receptacle. in the middle of the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Receptáculo conductor de calor de alta calidad. Se coloca en medio de la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Un récipient conducteur de chaleur de belle facture, au centre de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3703,7 +3703,7 @@ local tavernaCosmetics = {
 			en =
 			"It is said this pot once stood in the lounge of the House of Hades, used by its head Chef to cook meals for Lord Hades and his family and guests.",
 			-- es =
-			-- "It is said this pot once stood in the lounge of the House of Hades, used by its head Chef to cook meals for Lord Hades and his family and guests.",
+			"Se dice que esta olla estuvo una vez en el salón de la Morada de Hades, utilizado por el cocinero principal para preparar la comida del Señor Hades y a su familia e invitados.",
 			fr =
 			"On raconte que cette marmite trônait jadis dans le salon de la Maison d'Hadès, où le chef cuisinier préparait les repas du seigneur Hadès, de sa famille et de ses invités.",
 			-- it =
@@ -3764,7 +3764,7 @@ local tavernaCosmetics = {
 			-- de = "Mosaic, Furious",
 			-- el = "Mosaic, Furious",
 			en = "Mosaic, Furious",
-			-- es = "Mosaic, Furious",
+			es = "Mosaico Furioso",
 			fr = "Mosaïque Furieuse",
 			-- it = "Mosaic, Furious",
 			-- ja = "Mosaic, Furious",
@@ -3784,8 +3784,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Simple natural stones with coloured glass inlays form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Simple natural stones with coloured glass inlays form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Simple natural stones with coloured glass inlays form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Un suelo decorativo formado por Piedras naturales sencillas y vidrio de colores. Se coloca en el centro de la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : De simples pierres naturelles serties d'incrustations de verre coloré composent ce sol central de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3815,9 +3815,9 @@ local tavernaCosmetics = {
 			-- el =
 			-- "The three furies Megaera, Alecto and Tisiphone do not care for lavish designs and decorations, but can appreciate the craftsmanship that went into this mosaic.",
 			en =
-			"The three furies Megaera, Alecto and Tisiphone do not care for lavish designs and decorations, but can appreciate the craftsmanship that went into this mosaic.",
-			-- es =
-			-- "The three furies Megaera, Alecto and Tisiphone do not care for lavish designs and decorations, but can appreciate the craftsmanship that went into this mosaic.",
+			"Las Erinias Megaera, Alecto and Tisiphone do not care for lavish designs and decorations, but can appreciate the craftsmanship that went into this mosaic.",
+			es =
+			"Las tres Erinias Megera, Alecto y Tisífone No les interesan las decoraciones ni los diseños lujosos, pero pueden apreciar la maestría que se invirtió en este mosaico.",
 			fr =
 			"Les trois Furies, Mégère, Alecto et Tisiphone, n'ont que faire des décors fastueux, mais savent apprécier le savoir-faire déployé dans cette mosaïque.",
 			-- it =
@@ -3875,7 +3875,7 @@ local tavernaCosmetics = {
 			-- de = "Mosaic, Gilded",
 			-- el = "Mosaic, Gilded",
 			en = "Mosaic, Gilded",
-			-- es = "Mosaic, Gilded",
+			es = "Mosaico Dorado",
 			fr = "Mosaïque Dorée",
 			-- it = "Mosaic, Gilded",
 			-- ja = "Mosaic, Gilded",
@@ -3895,8 +3895,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Strange, petal-like stones form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Strange, petal-like stones form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Strange, petal-like stones form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Un suelo decorativo formado por extrañas piedras similares a petalos. Se coloca en el centro de la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : D'étranges pierres en forme de pétales composent ce sol central de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -3927,8 +3927,8 @@ local tavernaCosmetics = {
 			-- "The four corners of this mosaic are said to point towards the four rivers of the Underworld: Styx, Acheron, Lethe, and Phlegethon.",
 			en =
 			"The four corners of this mosaic are said to point towards the four rivers of the Underworld: Styx, Acheron, Lethe, and Phlegethon.",
-			-- es =
-			-- "The four corners of this mosaic are said to point towards the four rivers of the Underworld: Styx, Acheron, Lethe, and Phlegethon.",
+			es =
+			"Se dice que las cuatro esquinas de este mosaico apuntan a los cuatro ríos del Inframundo: Estigia, Aqueronte, Leteo y Flegetonte .",
 			fr =
 			"Les quatre coins de cette mosaïque indiqueraient les quatre fleuves des Enfers : le Styx, l'Achéron, le Léthé et le Phlégéthon.",
 			-- it =
@@ -3985,7 +3985,7 @@ local tavernaCosmetics = {
 			-- de = "Mosaic, Royal",
 			-- el = "Mosaic, Royal",
 			en = "Mosaic, Royal",
-			-- es = "Mosaic, Royal",
+			es = "Mosaico Real",
 			fr = "Mosaïque Royale",
 			-- it = "Mosaic, Royal",
 			-- ja = "Mosaic, Royal",
@@ -4005,8 +4005,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Gold patterns inset to white stones form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Gold patterns inset to white stones form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Gold patterns inset to white stones form this central flooring in the {#BoldFormatGraftDark}Taverna{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Un suelo decorativo formado por patrones dorados incrustados en piedras blancas. Se coloca en el centro de la {#BoldFormatGraftDark}Taverna{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des motifs dorés incrustés dans des pierres blanches composent ce sol central de la {#BoldFormatGraftDark}Taverne{#Prev}.",
 			-- it =
@@ -4037,8 +4037,8 @@ local tavernaCosmetics = {
 			-- "Lord Hades of the Underworld is not known for any display of wealth, but also did not order this mosaic be removed once he discovered its existence.",
 			en =
 			"Lord Hades of the Underworld is not known for any display of wealth, but also did not order this mosaic be removed once he discovered its existence.",
-			-- es =
-			-- "Lord Hades of the Underworld is not known for any display of wealth, but also did not order this mosaic be removed once he discovered its existence.",
+			es =
+			"El Señor del Inframundo Hades no es conocido por hacer gala de su riqueza, pero tampoco ordenó que se retirara este mosaico una vez que descubrió su existencia.",
 			fr =
 			"Le seigneur Hadès n'est guère porté sur l'étalage de richesses, mais il n'a pas non plus ordonné le retrait de cette mosaïque lorsqu'il en a découvert l'existence.",
 			-- it =
@@ -4097,7 +4097,7 @@ local tavernaCosmetics = {
 			-- de = "Tassels, Deathly",
 			-- el = "Tassels, Deathly",
 			en = "Tassels, Deathly",
-			-- es = "Tassels, Deathly",
+			es = "Guirnaldas Mortales",
 			fr = "Guirlandes Mortuaires",
 			-- it = "Tassels, Deathly",
 			-- ja = "Tassels, Deathly",
@@ -4117,8 +4117,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Protective and decorative intimidating charms near to the Princess' tent.",
 			en =
 			"{$Keywords.CosmeticSwap}: Protective and decorative intimidating charms near to the Princess' tent.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Protective and decorative intimidating charms near to the Princess' tent.",
+			es =
+			"{$Keywords.CosmeticSwap}. Amuletos colgantes decorativos de apariencia intimidante que se colocan cerca de la tienda de la Princesa.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des charmes protecteurs et décoratifs à l'aspect intimidant, près de la tente de la Princesse.",
 			-- it =
@@ -4149,8 +4149,8 @@ local tavernaCosmetics = {
 			-- "Some forget that while most living beings enter the Underworld as shades, they also leave behind the mortal part of themselves on the Surface.",
 			en =
 			"Some forget that while most living beings enter the Underworld as shades, they also leave behind the mortal part of themselves on the Surface.",
-			-- es =
-			-- "Some forget that while most living beings enter the Underworld as shades, they also leave behind the mortal part of themselves on the Surface.",
+			es =
+			"Algunos olvidan que mientras que la mayoría de seres vivos ingresan al Inframundo como sombras, tambien dejan atras la parte mortal de si mismos en la Superficie.",
 			fr =
 			"Certains oublient que si la plupart des êtres vivants entrent aux Enfers sous forme d'ombres, ils laissent aussi derrière eux, à la Surface, leur part mortelle.",
 			-- it =
@@ -4211,7 +4211,7 @@ local tavernaCosmetics = {
 			-- de = "Rope, Deathly",
 			-- el = "Rope, Deathly",
 			en = "Rope, Deathly",
-			-- es = "Rope, Deathly",
+			es = "Cuerda Letal",
 			fr = "Cordes Mortuaires",
 			-- it = "Rope, Deathly",
 			-- ja = "Rope, Deathly",
@@ -4231,8 +4231,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Bound remembrances of the dead hanging above the {#BoldFormatGraftDark}Cauldron{#Prev}.",
 			en =
 			"{$Keywords.CosmeticSwap}: Bound remembrances of the dead hanging above the {#BoldFormatGraftDark}Cauldron{#Prev}.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Bound remembrances of the dead hanging above the {#BoldFormatGraftDark}Cauldron{#Prev}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Amuletos que reuerdan a los muertos que se colocan por encima del {#BoldFormatGraftDark}Caldero{#Prev}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des souvenirs des morts liés ensemble, suspendus au-dessus du {#BoldFormatGraftDark}Chaudron{#Prev}.",
 			-- it =
@@ -4263,8 +4263,8 @@ local tavernaCosmetics = {
 			-- "They channel the energy of souls departing from the Surface, to enhance the potency of the Princess' concoctions.",
 			en =
 			"They channel the energy of souls departing from the Surface, to enhance the potency of the Princess' concoctions.",
-			-- es =
-			-- "They channel the energy of souls departing from the Surface, to enhance the potency of the Princess' concoctions.",
+			es =
+			"Canalizan la energia de las sombras que abandonan la Superficie para potenciar los conjuros de la Princesa.",
 			fr =
 			"Ils canalisent l'énergie des âmes qui quittent la Surface, afin d'accroître la puissance des concoctions de la Princesse.",
 			-- it =
@@ -4326,7 +4326,7 @@ local tavernaCosmetics = {
 			-- de = "Stage, Serpentine",
 			-- el = "Stage, Serpentine",
 			en = "Stage, Serpentine",
-			-- es = "Stage, Serpentine",
+			es = "Escenario Serpentino",
 			fr = "Estrade Serpentine",
 			-- it = "Stage, Serpentine",
 			-- ja = "Stage, Serpentine",
@@ -4346,8 +4346,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Cold and strong flooring directly beneath the {$Keywords.MusicPlayer}.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Cold and strong flooring directly beneath the {$Keywords.MusicPlayer}.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Cold and strong flooring directly beneath the {$Keywords.MusicPlayer}.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Un suelo frío y duro que se coloca a los pies de la {$Keywords.MusicPlayer}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un sol froid et solide, directement sous {$Keywords.MusicPlayer}.",
 			-- it =
@@ -4378,8 +4378,8 @@ local tavernaCosmetics = {
 			-- "Snakes are not commonly what comes to mind when one thinks of music, but the rhythmic movement of their bodies and swaying motion of their necks can enchant the unsuspecting observer just as well.",
 			en =
 			"Snakes are not commonly what comes to mind when one thinks of music, but the rhythmic movement of their bodies and swaying motion of their necks can enchant the unsuspecting observer just as well.",
-			-- es =
-			-- "Snakes are not commonly what comes to mind when one thinks of music, but the rhythmic movement of their bodies and swaying motion of their necks can enchant the unsuspecting observer just as well.",
+			es =
+			"Las serpientes no son lo primero que se te viene a la mente cuando piensas en la música, pero el movimiento rítmico de sus cuerpos y el valanceo de sus cuellos pueden encantar a espectadores desprevenidos.",
 			fr =
 			"Les serpents ne sont pas ce qui vient d'abord à l'esprit quand on pense à la musique, mais le mouvement rythmé de leur corps et le balancement de leur cou peuvent envoûter tout aussi bien l'observateur imprudent.",
 			-- it =
@@ -4439,7 +4439,7 @@ local tavernaCosmetics = {
 			-- de = "Stage, Royal",
 			-- el = "Stage, Royal",
 			en = "Stage, Royal",
-			-- es = "Stage, Royal",
+			es = "Escenario Reall",
 			fr = "Estrade Royale",
 			-- it = "Stage, Royal",
 			-- ja = "Stage, Royal",
@@ -4459,8 +4459,8 @@ local tavernaCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Imposing and commanding flooring directly beneath the {$Keywords.MusicPlayer}.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Imposing and commanding flooring directly beneath the {$Keywords.MusicPlayer}.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Imposing and commanding flooring directly beneath the {$Keywords.MusicPlayer}.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Un suelo imponente y dominante que se coloca a los pies de la {$Keywords.MusicPlayer}.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un sol imposant et majestueux, directement sous {$Keywords.MusicPlayer}.",
 			-- it =
@@ -4491,8 +4491,8 @@ local tavernaCosmetics = {
 			-- "Good music is known to focus the attention of entire crowds on the one performing it, and this stage will give them something to feast their eyes on as well.",
 			en =
 			"Good music is known to focus the attention of entire crowds on the one performing it, and this stage will give them something to feast their eyes on as well.",
-			-- es =
-			-- "Good music is known to focus the attention of entire crowds on the one performing it, and this stage will give them something to feast their eyes on as well.",
+			es =
+			"Es bien sabido que la buena música logra centrar la atención de multitudes enteras en quien la interpreta, y este escenario también les ofrecerá algo con lo que deleitar la vista.",
 			fr =
 			"La bonne musique sait capter sur celui qui la joue l'attention de foules entières, et cette estrade leur donnera aussi de quoi se rincer l'œil.",
 			-- it =
