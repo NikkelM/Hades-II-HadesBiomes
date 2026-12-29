@@ -4564,7 +4564,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Antos",
 			-- el = "Charm, Antos",
 			en = "Charm, Antos",
-			-- es = "Charm, Antos",
+			es = "Talismanes de Antos",
 			fr = "Talismans d'Antos",
 			-- it = "Charm, Antos",
 			-- ja = "Charm, Antos",
@@ -4584,8 +4584,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Strategic embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Strategic embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Strategic embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos estratégicos para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement stratégique pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -4616,8 +4616,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his mentor and friend Achilles.",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his mentor and friend Achilles.",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his mentor and friend Achilles.",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, Este amuleto se lo regaló su mentor y amigo, Aquiles.",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque lui fut offerte par son mentor et ami Achille.",
 			-- it =
@@ -4677,7 +4677,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Fidi",
 			-- el = "Charm, Fidi",
 			en = "Charm, Fidi",
-			-- es = "Charm, Fidi",
+			es = "Talismanes de Fidi",
 			fr = "Talismans de Fidi",
 			-- it = "Charm, Fidi",
 			-- ja = "Charm, Fidi",
@@ -4697,8 +4697,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Reptilian embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Reptilian embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Reptilian embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos reptilianos para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement reptilien pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -4729,8 +4729,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his servant and trusted companion Dusa.",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his servant and trusted companion Dusa.",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his servant and trusted companion Dusa.",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, Este amuleto se lo regaló su sirvienta y compañera de confianza, Dusa.",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque lui fut offerte par sa servante et fidèle compagne Dusa.",
 			-- it =
@@ -4782,7 +4782,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Battie",
 			-- el = "Charm, Battie",
 			en = "Charm, Battie",
-			-- es = "Charm, Battie",
+			es = "Talismanes de Battie",
 			fr = "Talismans de Battie",
 			-- it = "Charm, Battie",
 			-- ja = "Charm, Battie",
@@ -4802,8 +4802,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Furious embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Furious embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Furious embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos furiosos para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement furieux pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -4834,8 +4834,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by the Fury Megaera herself, as a token of her complex affections.",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by the Fury Megaera herself, as a token of her complex affections.",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by the Fury Megaera herself, as a token of her complex affections.",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, Este amuleto se lo regaló la propia Furia Megera, como muestra de sus complejos afectos.",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque lui fut offerte par la Furie Mégère elle-même, en gage de sa complexe affection.",
 			-- it =
@@ -4887,7 +4887,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Shady",
 			-- el = "Charm, Shady",
 			en = "Charm, Shady",
-			-- es = "Charm, Shady",
+			es = "Talismanes de Shady",
 			fr = "Talismans de Shady",
 			-- it = "Charm, Shady",
 			-- ja = "Charm, Shady",
@@ -4907,8 +4907,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Steadfast embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Steadfast embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Steadfast embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos robustos para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement inébranlable pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -4939,8 +4939,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by the shade Sisyphus and depicts his trusted rock companion, Bouldy.",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by the shade Sisyphus and depicts his trusted rock companion, Bouldy.",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by the shade Sisyphus and depicts his trusted rock companion, Bouldy.",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, Este amuleto se lo regaló la sombra Sísifo y representa a su fiel compañero, Roquita.",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque lui fut offerte par l'ombre de Sisyphe et représente son fidèle compagnon de pierre, Bouldy.",
 			-- it =
@@ -4993,7 +4993,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Rib",
 			-- el = "Charm, Rib",
 			en = "Charm, Rib",
-			-- es = "Charm, Rib",
+			es = "Talismanes de Rib",
 			fr = "Talismans de Rib",
 			-- it = "Charm, Rib",
 			-- ja = "Charm, Rib",
@@ -5013,8 +5013,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Skeletal embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Skeletal embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Skeletal embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos esqueléticos para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement squelettique pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -5045,8 +5045,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his buddy Skelly, and bears a striking resemblance to Commander Schelemeus...",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his buddy Skelly, and bears a striking resemblance to Commander Schelemeus...",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by his buddy Skelly, and bears a striking resemblance to Commander Schelemeus...",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, Este amuleto se lo regaló su amigo Huesos y guarda un parecido sorprendente con el comandante Uesopos...",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque lui fut offerte par son copain Skelly, et ressemble étrangement au Commandant...",
 			-- it =
@@ -5135,7 +5135,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Mort",
 			-- el = "Charm, Mort",
 			en = "Charm, Mort",
-			-- es = "Charm, Mort",
+			es = "Talismanes de Mort",
 			fr = "Talismans de la Mort",
 			-- it = "Charm, Mort",
 			-- ja = "Charm, Mort",
@@ -5155,8 +5155,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Scurrying embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Scurrying embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Scurrying embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos escurridizos para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement trottinant pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -5187,8 +5187,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by Thanatos, God of the Dead, occasional ally and more than that.",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by Thanatos, God of the Dead, occasional ally and more than that.",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm was given to him by Thanatos, God of the Dead, occasional ally and more than that.",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, Este amuleto se lo regaló Tánatos, Dios de la Muerte, aliado ocasional y algo más que eso.",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque lui fut offerte par Thanatos, dieu de la Mort, allié occasionnel et bien plus encore.",
 			-- it =
@@ -5247,7 +5247,7 @@ local preRunCosmetics = {
 			-- de = "Charm, Solo",
 			-- el = "Charm, Solo",
 			en = "Charm, Solo",
-			-- es = "Charm, Solo",
+			es = "Talismanes de Solo",
 			fr = "Talismans de Solo",
 			-- it = "Charm, Solo",
 			-- ja = "Charm, Solo",
@@ -5267,8 +5267,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Pettable embellishment to the warded gateways leading both above and below.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Pettable embellishment to the warded gateways leading both above and below.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Pettable embellishment to the warded gateways leading both above and below.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Adornos acariciables para las salidas hacia el Inframundo y la superficie.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un ornement à caresser pour les portails protégés menant en haut comme en bas.",
 			-- it =
@@ -5299,8 +5299,8 @@ local preRunCosmetics = {
 			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm depicts the hound of hell in its most terrifying form.",
 			en =
 			"Recovered from the belongings of your brother Zagreus in his bedchamber, this charm depicts the hound of hell in its most terrifying form.",
-			-- es =
-			-- "Recovered from the belongings of your brother Zagreus in his bedchamber, this charm depicts the hound of hell in its most terrifying form.",
+			es =
+			"Recuperado de los aposentos de tu hermano Zagreo, este amuleto representa al sabueso del infierno en su forma más aterradora.",
 			fr =
 			"Récupérée parmi les affaires de votre frère Zagreus dans sa chambre, cette breloque représente le chien des Enfers sous sa forme la plus terrifiante.",
 			-- it =
@@ -5356,7 +5356,7 @@ local preRunCosmetics = {
 			-- de = "Dais, Fancy",
 			-- el = "Dais, Fancy",
 			en = "Dais, Fancy",
-			-- es = "Dais, Fancy",
+			es = "Tarima Elegante",
 			fr = "Dalle Raffinée",
 			-- it = "Dais, Fancy",
 			-- ja = "Dais, Fancy",
@@ -5376,8 +5376,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Intricate stone platform, set right where {$Keywords.CharSkelly} typically resides.",
 			en =
 			"{$Keywords.CosmeticSwap}: Intricate stone platform, set right where {$Keywords.CharSkelly} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Intricate stone platform, set right where {$Keywords.CharSkelly} typically resides.",
+			es =
+			"{$Keywords.CosmeticSwap}. Una plataforma de diseño complejo en piedra. Se coloca justo debajo de {$Keywords.CharSkelly}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Une plateforme de pierre finement ouvragée, là où {$Keywords.CharSkelly} se tient habituellement.",
 			-- it =
@@ -5408,8 +5408,8 @@ local preRunCosmetics = {
 			-- "With symbolisms as could be found in the House of Hades in times past, the Commander should be suitably inspired to great deeds while standing upon this dais.",
 			en =
 			"With symbolisms as could be found in the House of Hades in times past, the Commander should be suitably inspired to great deeds while standing upon this dais.",
-			-- es =
-			-- "With symbolisms as could be found in the House of Hades in times past, the Commander should be suitably inspired to great deeds while standing upon this dais.",
+			es =
+			"Con simbolismos como los que podían encontrarse en la Morada de Hades en tiempos pretéritos, el Comandante debería sentirse debidamente inspirado para realizar grandes hazañas mientras permanece sobre esta plataforma.",
 			fr =
 			"Avec des symboles tels qu'on en trouvait jadis dans la Maison d'Hadès, le Commandant devrait être dûment inspiré à de grands exploits en se tenant sur ce piédestal.",
 			-- it =
@@ -5469,7 +5469,7 @@ local preRunCosmetics = {
 			-- de = "Dais, Olympian",
 			-- el = "Dais, Olympian",
 			en = "Dais, Olympian",
-			-- es = "Dais, Olympian",
+			es = "Tarima Olímpica",
 			fr = "Dalle Olympienne",
 			-- it = "Dais, Olympian",
 			-- ja = "Dais, Olympian",
@@ -5488,9 +5488,9 @@ local preRunCosmetics = {
 			-- el =
 			-- "{$Keywords.CosmeticSwap}: Watchful stone platform, set right where {$Keywords.CharSkelly} typically resides.",
 			en =
-			"{$Keywords.CosmeticSwap}: Watchful stone platform, set right where {$Keywords.CharSkelly} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Watchful stone platform, set right where {$Keywords.CharSkelly} typically resides.",
+			"{$Keywords.CosmeticSwap}. Una plataforma de diseño complejo en piedra. Se coloca justo debajo de {$Keywords.CharSkelly}.",
+			es =
+			"{$Keywords.CosmeticSwap}. Una plataforma observadora en piedra. Se coloca justo debajo de {$Keywords.CharSkelly}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Une plateforme de pierre vigilante, là où {$Keywords.CharSkelly} se tient habituellement.",
 			-- it =
@@ -5521,8 +5521,8 @@ local preRunCosmetics = {
 			-- "What better way for the Commander to prove that he is favoured by the gods themselves, than to stand upon a dais crafted in their honour?",
 			en =
 			"What better way for the Commander to prove that he is favoured by the gods themselves, than to stand upon a dais crafted in their honour?",
-			-- es =
-			-- "What better way for the Commander to prove that he is favoured by the gods themselves, than to stand upon a dais crafted in their honour?",
+			es =
+			"¿Qué mejor manera para el Comandante de demostrar que goza del favor de los propios dioses que situandose sobre una plataforma erigida en su honor?",
 			fr =
 			"Quoi de mieux, pour que le Commandant prouve qu'il a la faveur des dieux eux-mêmes, que de se tenir sur un piédestal façonné en leur honneur ?",
 			-- it =
@@ -5578,7 +5578,7 @@ local preRunCosmetics = {
 			-- de = "Dais, Psychopomp",
 			-- el = "Dais, Psychopomp",
 			en = "Dais, Psychopomp",
-			-- es = "Dais, Psychopomp",
+			es = "Tarima Psicopompo",
 			fr = "Dalle Psychopompe",
 			-- it = "Dais, Psychopomp",
 			-- ja = "Dais, Psychopomp",
@@ -5598,8 +5598,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Rich stone platform, set right where {$Keywords.CharSkelly} typically resides.",
 			en =
 			"{$Keywords.CosmeticSwap}: Rich stone platform, set right where {$Keywords.CharSkelly} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Rich stone platform, set right where {$Keywords.CharSkelly} typically resides.",
+			es =
+			"{$Keywords.CosmeticSwap}. Una plataforma Rica en piedra. Se coloca justo debajo de {$Keywords.CharSkelly}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Une riche plateforme de pierre, là où {$Keywords.CharSkelly} se tient habituellement.",
 			-- it =
@@ -5630,8 +5630,8 @@ local preRunCosmetics = {
 			-- "Stories speak of a wretch not dissimilar to the Commander, who once was employed by a certain ferryman to assist with an important matter in the House of Hades.",
 			en =
 			"Stories speak of a wretch not dissimilar to the Commander, who once was employed by a certain ferryman to assist with an important matter in the House of Hades.",
-			-- es =
-			-- "Stories speak of a wretch not dissimilar to the Commander, who once was employed by a certain ferryman to assist with an important matter in the House of Hades.",
+			es =
+			"Las historias hablan de un miserable similar al Comandante, el cual fue una vez contratado por cierto barquero para ayudar en un asunto importante en la Morada de Hades.",
 			fr =
 			"Les récits parlent d'un gueux assez semblable au Commandant, jadis employé par un certain nocher pour l'assister dans une affaire d'importance à la Maison d'Hadès.",
 			-- it =
@@ -5693,7 +5693,7 @@ local preRunCosmetics = {
 			-- de = "Effigies, Scary",
 			-- el = "Effigies, Scary",
 			en = "Effigies, Scary",
-			-- es = "Effigies, Scary",
+			es = "Efigies Aterradoras",
 			fr = "Mannequins Effrayants",
 			-- it = "Effigies, Scary",
 			-- ja = "Effigies, Scary",
@@ -5713,8 +5713,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Bird-repelling targets for martial training, set behind where {$Keywords.CharSkelly} typically resides.",
 			en =
 			"{$Keywords.CosmeticSwap}: Bird-repelling targets for martial training, set behind where {$Keywords.CharSkelly} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Bird-repelling targets for martial training, set behind where {$Keywords.CharSkelly} typically resides.",
+			es =
+			"{$Keywords.CosmeticSwap}. Muñecos de entrenamiento ahuyentaaves. Se colocan detrás de {$Keywords.CharSkelly}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des cibles d'entraînement au combat qui font fuir les oiseaux, derrière l'endroit où {$Keywords.CharSkelly} se tient habituellement.",
 			-- it =
@@ -5745,8 +5745,8 @@ local preRunCosmetics = {
 			-- "Though he would never complain about it to the Princess, the Commander has been seen to shoo away the occasional bird that mistook him for a resting place.",
 			en =
 			"Though he would never complain about it to the Princess, the Commander has been seen to shoo away the occasional bird that mistook him for a resting place.",
-			-- es =
-			-- "Though he would never complain about it to the Princess, the Commander has been seen to shoo away the occasional bird that mistook him for a resting place.",
+			es =
+			"Aunque jamás se quejaría de ello ante la princesa, Se ha visto al Comandante espantar a algún que otro pájaro que lo confundió con un lugar donde descansar.",
 			fr =
 			"Bien qu'il ne s'en plaindrait jamais auprès de la Princesse, on a vu le Commandant chasser plus d'un oiseau l'ayant pris pour un perchoir.",
 			-- it =
@@ -5810,7 +5810,7 @@ local preRunCosmetics = {
 			-- de = "Effigies, Psychopomp",
 			-- el = "Effigies, Psychopomp",
 			en = "Effigies, Psychopomp",
-			-- es = "Effigies, Psychopomp",
+			es = "Efigies Psicopompas",
 			fr = "Mannequins Psychopompes",
 			-- it = "Effigies, Psychopomp",
 			-- ja = "Effigies, Psychopomp",
@@ -5830,8 +5830,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticSwap}: Ever-present targets for martial training, set behind where {$Keywords.CharSkelly} typically resides.",
 			en =
 			"{$Keywords.CosmeticSwap}: Ever-present targets for martial training, set behind where {$Keywords.CharSkelly} typically resides.",
-			-- es =
-			-- "{$Keywords.CosmeticSwap}: Ever-present targets for martial training, set behind where {$Keywords.CharSkelly} typically resides.",
+			es =
+			"{$Keywords.CosmeticSwap}. Muñecos de entrenamiento confiables. Se colocan detrás de {$Keywords.CharSkelly}.",
 			fr =
 			"{$Keywords.CosmeticSwap} : Des cibles d'entraînement au combat omniprésentes, derrière l'endroit où {$Keywords.CharSkelly} se tient habituellement.",
 			-- it =
@@ -5862,8 +5862,8 @@ local preRunCosmetics = {
 			-- "The boatman Charon can be in many places at once, and is always watching, even if only through the eyes of his many associates.",
 			en =
 			"The boatman Charon can be in many places at once, and is always watching, even if only through the eyes of his many associates.",
-			-- es =
-			-- "The boatman Charon can be in many places at once, and is always watching, even if only through the eyes of his many associates.",
+			es =
+			"El barquero Caronte puede estar en varios lugares a la vez, y siempre esta viendo, incluso si solo es a través de los ojos de sus muchos colaboradores.",
 			fr =
 			"Le nocher Charon peut se trouver en plusieurs lieux à la fois, et il observe toujours, ne serait-ce qu'à travers les yeux de ses nombreux associés.",
 			-- it =
@@ -5933,7 +5933,7 @@ local preRunCosmetics = {
 			-- de = "Statue, Daemonic",
 			-- el = "Statue, Daemonic",
 			en = "Statue, Daemonic",
-			-- es = "Statue, Daemonic",
+			es = "Estatua Demoníaca",
 			fr = "Statue Démoniaque",
 			-- it = "Statue, Daemonic",
 			-- ja = "Statue, Daemonic",
@@ -5953,8 +5953,8 @@ local preRunCosmetics = {
 			-- "{$Keywords.CosmeticAltAdd}: Stone slab reduced by chisel to the unmistakable form of the fearsome Hound of Hell, Cerberus.",
 			en =
 			"{$Keywords.CosmeticAltAdd}: Stone slab reduced by chisel to the unmistakable form of the fearsome Hound of Hell, Cerberus.",
-			-- es =
-			-- "{$Keywords.CosmeticAltAdd}: Stone slab reduced by chisel to the unmistakable form of the fearsome Hound of Hell, Cerberus.",
+			es =
+			"{$Keywords.CosmeticAltAdd}. Una roca cincelada hasta representar de forma inequívoca al temible Sabueso del Inframundo, Cerbero.",
 			fr =
 			"{$Keywords.CosmeticAltAdd} : Un bloc de pierre réduit au ciseau jusqu'à prendre la forme reconnaissable entre toutes du redoutable Chien des Enfers, Cerbère.",
 			-- it =
@@ -5985,8 +5985,8 @@ local preRunCosmetics = {
 			-- "Every shade in the Underworld knows of Cerberus, the three-headed guardian of the House of Hades. Few have seen him themselves, yet all know of his terrifying appearance.",
 			en =
 			"Every shade in the Underworld knows of Cerberus, the three-headed guardian of the House of Hades. Few have seen him themselves, yet all know of his terrifying appearance.",
-			-- es =
-			-- "Every shade in the Underworld knows of Cerberus, the three-headed guardian of the House of Hades. Few have seen him themselves, yet all know of his terrifying appearance.",
+			es =
+			"Todas las sombras del Inframundo conocen a Cerbero, el guardián de tres cabezas de la Morada de Hades. Pocos lo han visto con sus propios ojos y, sin embargo, todos conocen su aterradora apariencia.",
 			fr =
 			"Toutes les ombres des Enfers connaissent Cerbère, le gardien à trois têtes de la Maison d'Hadès. Peu l'ont vu de leurs yeux, et pourtant toutes savent à quel point son allure est terrifiante.",
 			-- it =
@@ -6051,7 +6051,7 @@ local preRunCosmetics = {
 			-- de = "Altar of Ashes, Crossroads",
 			-- el = "Altar of Ashes, Crossroads",
 			en = "Altar of Ashes, Crossroads",
-			-- es = "Altar of Ashes, Crossroads",
+			es = "Altar de las Cenizas de Las Encrucijadas",
 			-- fr = "Altar of Ashes, Crossroads",
 			-- it = "Altar of Ashes, Crossroads",
 			-- ja = "Altar of Ashes, Crossroads",
@@ -6068,7 +6068,7 @@ local preRunCosmetics = {
 			-- de = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
 			-- el = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
 			en = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
-			-- es = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
+			es = "{$Keywords.CosmeticSwap}. Un conducto a lo arcano, inspirado en la luz de la luna..",
 			-- fr = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
 			-- it = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
 			-- ja = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by a moonlit evening.",
@@ -6086,7 +6086,8 @@ local preRunCosmetics = {
 			-- el = "Suspended in the air through skilled witchcraft, this magical fixture allows the Princess of the Underworld to unlock her hidden potential.",
 			en =
 			"Suspended in the air through skilled witchcraft, this magical fixture allows the Princess of the Underworld to unlock her hidden potential.",
-			-- es = "Suspended in the air through skilled witchcraft, this magical fixture allows the Princess of the Underworld to unlock her hidden potential.",
+			es =
+			"Suspendido en el aire mediante una hábil brujería, este artefacto mágico permite a la Princesa del Inframundo desatar todo su potencial.",
 			-- fr = "Suspended in the air through skilled witchcraft, this magical fixture allows the Princess of the Underworld to unlock her hidden potential.",
 			-- it = "Suspended in the air through skilled witchcraft, this magical fixture allows the Princess of the Underworld to unlock her hidden potential.",
 			-- ja = "Suspended in the air through skilled witchcraft, this magical fixture allows the Princess of the Underworld to unlock her hidden potential.",
@@ -6122,7 +6123,7 @@ local preRunCosmetics = {
 			-- de = "Altar of Ashes, Deathly",
 			-- el = "Altar of Ashes, Deathly",
 			en = "Altar of Ashes, Deathly",
-			-- es = "Altar of Ashes, Deathly",
+			es = "Altar de las Cenizas Mortal",
 			-- fr = "Altar of Ashes, Deathly",
 			-- it = "Altar of Ashes, Deathly",
 			-- ja = "Altar of Ashes, Deathly",
@@ -6139,7 +6140,7 @@ local preRunCosmetics = {
 			-- de = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
 			-- el = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
 			en = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
-			-- es = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
+			es = "{$Keywords.CosmeticSwap}. Un conducto a lo arcano, inspirado en la transición al más allá.",
 			-- fr = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
 			-- it = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
 			-- ja = "{$Keywords.CosmeticSwap}: A conduit of the Arcane inspired by the transition to the afterlife.",
@@ -6157,7 +6158,8 @@ local preRunCosmetics = {
 			-- el = "The boatman Charon accompanies all mortal souls on their journey through the Underworld, but the judging of their fate he leaves to others.",
 			en =
 			"The boatman Charon accompanies all mortal souls on their journey through the Underworld, but the judging of their fate he leaves to others.",
-			-- es = "The boatman Charon accompanies all mortal souls on their journey through the Underworld, but the judging of their fate he leaves to others.",
+			es =
+			"El barquero Caronte acompaña a todas las almas mortales en su viaje al Inframundo, pero deja a otros el juicio sobre su destino.",
 			-- fr = "The boatman Charon accompanies all mortal souls on their journey through the Underworld, but the judging of their fate he leaves to others.",
 			-- it = "The boatman Charon accompanies all mortal souls on their journey through the Underworld, but the judging of their fate he leaves to others.",
 			-- ja = "The boatman Charon accompanies all mortal souls on their journey through the Underworld, but the judging of their fate he leaves to others.",
@@ -6224,7 +6226,7 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- de = "Arcana, Far-Travelled",
 		-- el = "Arcana, Far-Travelled",
 		en = "Arcana, Far-Travelled",
-		-- es = "Arcana, Far-Travelled",
+		es = "Arcanos Aventurados",
 		fr = "Arcanes du Grand Voyage",
 		-- it = "Arcana, Far-Travelled",
 		-- ja = "Arcana, Far-Travelled",
@@ -6244,8 +6246,8 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- "{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}4 {#Prev}alternate themes, featuring the Underworld regions Zagreus once escaped from.",
 		en =
 		"{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}4 {#Prev}alternate themes, featuring the Underworld regions Zagreus once escaped from.",
-		-- es =
-		-- "{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}4 {#Prev}alternate themes, featuring the Underworld regions Zagreus once escaped from.",
+		es =
+		"{$Keywords.CosmeticDeck}. Conjunto de {#UpgradeFormatDark}4 {#Prev}diseños diferentes basados en las regiones del Inframundo de las que Zagreo intentó escapar una vez.",
 		fr =
 		"{$Keywords.CosmeticDeck} : Un ensemble de {#UpgradeFormatDark}4 {#Prev}thèmes alternatifs, à l'effigie des régions des Enfers dont Zagreus s'est jadis échappé.",
 		-- it =
@@ -6276,8 +6278,8 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- "Your brother's journey through his father's domain was a deadly one, but also filled with extraordinary sights.",
 		en =
 		"Your brother's journey through his father's domain was a deadly one, but also filled with extraordinary sights.",
-		-- es =
-		-- "Your brother's journey through his father's domain was a deadly one, but also filled with extraordinary sights.",
+		es =
+		"La aventura de tu hermano por los dominios de su padre fue una arriesgada, pero tambien estuvo llena de vistas impresionantes.",
 		fr =
 		"Le périple de votre frère à travers le domaine de son père fut mortel, mais aussi rempli de spectacles extraordinaires.",
 		-- it =
@@ -6375,7 +6377,7 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- de = "Arcana, Antagonistic",
 		-- el = "Arcana, Antagonistic",
 		en = "Arcana, Antagonistic",
-		-- es = "Arcana, Antagonistic",
+		es = "Arcanos Antagónicos",
 		fr = "Arcanes Antagonistes",
 		-- it = "Arcana, Antagonistic",
 		-- ja = "Arcana, Antagonistic",
@@ -6395,8 +6397,8 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- "{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}4 {#Prev}alternate themes, featuring some of the Underworld's most notorious safe-keepers.",
 		en =
 		"{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}4 {#Prev}alternate themes, featuring some of the Underworld's most notorious safe-keepers.",
-		-- es =
-		-- "{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}4 {#Prev}alternate themes, featuring some of the Underworld's most notorious safe-keepers.",
+		es =
+		"{$Keywords.CosmeticDeck}. Conjunto de {#UpgradeFormatDark}4 {#Prev}diseños diferentes que referencian a los guardianes más notables del Inframundo.",
 		fr =
 		"{$Keywords.CosmeticDeck} : Un ensemble de {#UpgradeFormatDark}4 {#Prev}thèmes alternatifs, à l'effigie de quelques-uns des gardiens les plus redoutés des Enfers.",
 		-- it =
@@ -6427,8 +6429,8 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- "Escaping the Underworld, while not impossible, is made that much more difficult through its various wardens.",
 		en =
 		"Escaping the Underworld, while not impossible, is made that much more difficult through its various wardens.",
-		-- es =
-		-- "Escaping the Underworld, while not impossible, is made that much more difficult through its various wardens.",
+		es =
+		"Aunque escapar del Inframundo no es imposible, se vuelve mucho más complicado gracias a sus guardianes.",
 		fr =
 		"S'échapper des Enfers, sans être impossible, est rendu bien plus ardu par leurs divers gardiens.",
 		-- it =
@@ -6513,7 +6515,7 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- de = "Arcana, Olympian",
 		-- el = "Arcana, Olympian",
 		en = "Arcana, Olympian",
-		-- es = "Arcana, Olympian",
+		es = "Arcanos Olímpicos",
 		fr = "Arcanes Olympiennes",
 		-- it = "Arcana, Olympian",
 		-- ja = "Arcana, Olympian",
@@ -6533,8 +6535,8 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- "{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}13 {#Prev}alternate themes, featuring the various Olympian Gods and Goddesses aiding you on your journey.",
 		en =
 		"{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}13 {#Prev}alternate themes, featuring the various Olympian Gods and Goddesses aiding you on your journey.",
-		-- es =
-		-- "{$Keywords.CosmeticDeck}: Set of {#UpgradeFormatDark}13 {#Prev}alternate themes, featuring the various Olympian Gods and Goddesses aiding you on your journey.",
+		es =
+		"{$Keywords.CosmeticDeck}. Conjunto de {#UpgradeFormatDark}13 {#Prev}diseños diferentes inspirados en los diversos dioses y diosas olímpicos que te ayudan en tu aventura.",
 		fr =
 		"{$Keywords.CosmeticDeck} : Un ensemble de {#UpgradeFormatDark}13 {#Prev}thèmes alternatifs, à l'effigie des différents dieux et déesses de l'Olympe qui vous aident dans votre périple.",
 		-- it =
@@ -6565,8 +6567,8 @@ CosmeticsAPI.RegisterCardBackPack({
 		-- "It is widely known that Gods can be vain, so it is no wonder they go out of their way to ensure they are ever on your mind.",
 		en =
 		"It is widely known that Gods can be vain, so it is no wonder they go out of their way to ensure they are ever on your mind.",
-		-- es =
-		-- "It is widely known that Gods can be vain, so it is no wonder they go out of their way to ensure they are ever on your mind.",
+		es =
+		"Es bien sabido que los dioses pueden ser vanidosos, por lo que no es de extrañar que se aseguren de que no te los quites de la cabeza.",
 		fr =
 		"Il est bien connu que les dieux peuvent être vaniteux, il n'est donc pas étonnant qu'ils se donnent tant de mal pour rester constamment présents à votre esprit.",
 		-- it =
@@ -6748,8 +6750,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the the First of the Furies.",
 		en =
 		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the the First of the Furies.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the the First of the Furies.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a la Primera de las Furias.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the the First of the Furies.",
 		-- it =
@@ -6780,8 +6782,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“You know I can't let you pass, Zagreus. Don't expect me to go easy on you just because we've done this before.”",
 		en =
 		"“You know I can't let you pass, Zagreus. Don't expect me to go easy on you just because we've done this before.”",
-		-- es =
-		-- "“You know I can't let you pass, Zagreus. Don't expect me to go easy on you just because we've done this before.”",
+		es =
+		"“Ya sabes que no te puedo dejar pasar, Zagreo. No esperes que sea blanda contigo solo porque ya hemos hecho esto antes.”",
 		-- fr =
 		-- "“You know I can't let you pass, Zagreus. Don't expect me to go easy on you just because we've done this before.”",
 		-- it =
@@ -6849,8 +6851,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Harbinger of Death.",
 		en =
 		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Harbinger of Death.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Harbinger of Death.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa al Portador de la Muerte.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Harbinger of Death.",
 		-- it =
@@ -6879,9 +6881,10 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“Death approaches, whether you choose to embrace or reject it. Live your life with that in mind.”",
 		-- el =
 		-- "“Death approaches, whether you choose to embrace or reject it. Live your life with that in mind.”",
-		en = "“Death approaches, whether you choose to embrace or reject it. Live your life with that in mind.”",
-		-- es =
-		-- "“Death approaches, whether you choose to embrace or reject it. Live your life with that in mind.”",
+		en = 
+		"“Death approaches, whether you choose to embrace or reject it. Live your life with that in mind.”",
+		es =
+		"“La muerte se acerca, ya sea que decidas aceptarlo o rechazarlo. Vive tu vida teniéndolo presente.”",
 		-- fr =
 		-- "“Death approaches, whether you choose to embrace or reject it. Live your life with that in mind.”",
 		-- it =
@@ -6957,8 +6960,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Knave-King condemned to eternal toil.",
 		en =
 		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Knave-King condemned to eternal toil.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Knave-King condemned to eternal toil.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa al Rey de los Granujas, condenado a un trabajo eterno.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Knave-King condemned to eternal toil.",
 		-- it =
@@ -6989,8 +6992,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“I used to think that being king meant having all the answers. My time with Bouldy has taught me that sometimes, less is more.”",
 		en =
 		"“I used to think that being king meant having all the answers. My time with Bouldy has taught me that sometimes, less is more.”",
-		-- es =
-		-- "“I used to think that being king meant having all the answers. My time with Bouldy has taught me that sometimes, less is more.”",
+		es =
+		"“Solía pensar que ser rey significaba tener todas las respuestas. Pero mi tiempo con Roquita me ha enseñado que, a veces, menos es más.”",
 		-- fr =
 		-- "“I used to think that being king meant having all the answers. My time with Bouldy has taught me that sometimes, less is more.”",
 		-- it =
@@ -7064,9 +7067,10 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a certain Underworld Musician.",
 		-- el =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a certain Underworld Musician.",
-		en = "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a certain Underworld Musician.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a certain Underworld Musician.",
+		en = 
+		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a certain Underworld Musician.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a cierto músico del Inframundo.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a certain Underworld Musician.",
 		-- it =
@@ -7097,8 +7101,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“Once upon a time, the mere thought of singing again sent shivers down my spine. But you have given me the gift of song all over again, Zagreus.”",
 		en =
 		"“Once upon a time, the mere thought of singing again sent shivers down my spine. But you have given me the gift of song all over again, Zagreus.”",
-		-- es =
-		-- "“Once upon a time, the mere thought of singing again sent shivers down my spine. But you have given me the gift of song all over again, Zagreus.”",
+		es =
+		"“Hubo una vez en la que tan solo pensar en volver a cantar me provocaba escalofríos. Pero me has devuelto el don del canto, Zagreo.”",
 		-- fr =
 		-- "“Once upon a time, the mere thought of singing again sent shivers down my spine. But you have given me the gift of song all over again, Zagreus.”",
 		-- it =
@@ -7166,8 +7170,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a nymph that inspired many a song.",
 		en =
 		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a nymph that inspired many a song.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a nymph that inspired many a song.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a una ninfa que les inspiraba a muchos una canción.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a nymph that inspired many a song.",
 		-- it =
@@ -7196,9 +7200,10 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“Come here, Your Royal Majesty, and enjoy one of these treats I've prepared just for you.”",
 		-- el =
 		-- "“Come here, Your Royal Majesty, and enjoy one of these treats I've prepared just for you.”",
-		en = "“Come here, Your Royal Majesty, and enjoy one of these treats I've prepared just for you.”",
-		-- es =
-		-- "“Come here, Your Royal Majesty, and enjoy one of these treats I've prepared just for you.”",
+		en = 
+		"“Come here, Your Royal Majesty, and enjoy one of these treats I've prepared just for you.”",
+		es =
+		"“Venga aquí, Su Majestad, y disfrute de uno de estos aperitivos que he preparado para usted.”",
 		-- fr =
 		-- "“Come here, Your Royal Majesty, and enjoy one of these treats I've prepared just for you.”",
 		-- it =
@@ -7266,8 +7271,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a famed Hero of Troy.",
 		en =
 		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a famed Hero of Troy.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a famed Hero of Troy.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a un célebre Héroe de Troya.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a famed Hero of Troy.",
 		-- it =
@@ -7298,8 +7303,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“My fighting days are behind me, lad. But there is still more out there for you to discover, so seize the moment. Fear is for the weak.”",
 		en =
 		"“My fighting days are behind me, lad. But there is still more out there for you to discover, so seize the moment. Fear is for the weak.”",
-		-- es =
-		-- "“My fighting days are behind me, lad. But there is still more out there for you to discover, so seize the moment. Fear is for the weak.”",
+		es =
+		"“Mis días de luchar quedaron atrás, muchacho. Pero aún queda más por descubrir, así que aprovecha el momento. El miedo es para los débiles.”",
 		-- fr =
 		-- "“My fighting days are behind me, lad. But there is still more out there for you to discover, so seize the moment. Fear is for the weak.”",
 		-- it =
@@ -7367,8 +7372,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a Fallen Warrior.",
 		en =
 		"{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a Fallen Warrior.",
-		-- es =
-		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a Fallen Warrior.",
+		es =
+		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a un Guerrero Caído.",
 		-- fr =
 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a Fallen Warrior.",
 		-- it =
@@ -7399,8 +7404,8 @@ CosmeticsAPI.RegisterChthonicChid({
 		-- "“Come sit with me, stranger. I have come to welcome your visits, as they help distract myself from thinking of what was.”",
 		en =
 		"“Come sit with me, stranger. I have come to welcome your visits, as they help distract myself from thinking of what was.”",
-		-- es =
-		-- "“Come sit with me, stranger. I have come to welcome your visits, as they help distract myself from thinking of what was.”",
+		es =
+		"“Siéntate aquí, foráneo. He llegado a disfrutar tus visitas, puesto que me ayudan a distraerme de pensar en lo que fue.”",
 		-- fr =
 		-- "“Come sit with me, stranger. I have come to welcome your visits, as they help distract myself from thinking of what was.”",
 		-- it =
@@ -7452,11 +7457,11 @@ CosmeticsAPI.RegisterChthonicChid({
 })
 -- CosmeticsAPI.RegisterChthonicChid({
 -- 	Id = _PLUGIN.guid .. "." .. "Cosmetic_CollectablePersephone",
--- 	Name = {
+--	Name = {
 -- 		de = "Kind der Unterwelt (Persephone)",
 -- 		el = "Χθόνιο τέκνο: Περσεφόνη",
 -- 		en = "Chthonic Chid, Persephone",
--- 		es = "Mini Ctónica de Perséfone",
+--		es = "Mini Ctónica de Perséfone",
 -- 		fr = "Chthoni'mini Perséphone",
 -- 		it = "Figurina Ctonia (Persefone)",
 -- 		ja = "冥府キッド（ペルセポネ）",
@@ -7474,9 +7479,10 @@ CosmeticsAPI.RegisterChthonicChid({
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Queen of the Underworld.",
 -- 		-- el =
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Queen of the Underworld.",
--- 		en = "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Queen of the Underworld.",
+-- 		-- en =
+--		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Queen of the Underworld.",
 -- 		-- es =
--- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Queen of the Underworld.",
+-- 		-- "{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a la Reina del Inframundo.",
 -- 		-- fr =
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after the Queen of the Underworld.",
 -- 		-- it =
@@ -7506,9 +7512,9 @@ CosmeticsAPI.RegisterChthonicChid({
 -- 		-- el =
 -- 		-- "“Oh, my wonderful child, if only you knew what I would have done had only I known you breathed still and walked your Father's halls.”",
 -- 		en =
--- 		"“Oh, my wonderful child, if only you knew what I would have done had only I known you breathed still and walked your Father's halls.”",
--- 		-- es =
 -- 		-- "“Oh, my wonderful child, if only you knew what I would have done had only I known you breathed still and walked your Father's halls.”",
+-- 		-- es =
+-- 		-- "“Oh, mi precioso hijo, si tan solo supieras lo que habría hecho si hubiera sabido que aún respirabas y recorrías los pasillos de tu Padre.”",
 -- 		-- fr =
 -- 		-- "“Oh, my wonderful child, if only you knew what I would have done had only I known you breathed still and walked your Father's halls.”",
 -- 		-- it =
@@ -7577,7 +7583,7 @@ CosmeticsAPI.RegisterChthonicChid({
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a shy Gorgon Housekeeper.",
 -- 		en = "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a shy Gorgon Housekeeper.",
 -- 		-- es =
--- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a shy Gorgon Housekeeper.",
+-- 		"{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a una tímida Sirvienta Gorgona.",
 -- 		-- fr =
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned after a shy Gorgon Housekeeper.",
 -- 		-- it =
@@ -7609,7 +7615,7 @@ CosmeticsAPI.RegisterChthonicChid({
 -- 		en =
 -- 		"“Oh b-b-but Prince, I am just a servant of the House, I'm not important enough to have any figures being fashioned after myself!”",
 -- 		-- es =
--- 		-- "“Oh b-b-but Prince, I am just a servant of the House, I'm not important enough to have any figures being fashioned after myself!”",
+-- 		"“¡Oh, pe-pe-pero Principe, solo soy una sirvienta de la Morada, no soy lo suficientemente importante como para que se fabriquen figuras a mi imagen!”",
 -- 		-- fr =
 -- 		-- "“Oh b-b-but Prince, I am just a servant of the House, I'm not important enough to have any figures being fashioned after myself!”",
 -- 		-- it =
@@ -7678,7 +7684,7 @@ CosmeticsAPI.RegisterChthonicChid({
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned Night Incarnate.",
 -- 		en = "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned Night Incarnate.",
 -- 		-- es =
--- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned Night Incarnate.",
+-- 		-- "{$Keywords.CosmeticAdd}. Miniatura coleccionable de proporciones extrañas que representa a la Encarnación de la Noche.",
 -- 		-- fr =
 -- 		-- "{$Keywords.CosmeticAdd}: Oddly proportioned collectable figure fashioned Night Incarnate.",
 -- 		-- it =
@@ -7709,7 +7715,7 @@ CosmeticsAPI.RegisterChthonicChid({
 -- 		-- "“I may not be your Monther, Zagreus, but know that you will always be my Son.”",
 -- 		en = "“I may not be your Monther, Zagreus, but know that you will always be my Son.”",
 -- 		-- es =
--- 		-- "“I may not be your Monther, Zagreus, but know that you will always be my Son.”",
+-- 		-- "“Puede que no sea tu madre, Zagreo, pero recuerda que tú siempre serás mi Hijo.”",
 -- 		-- fr =
 -- 		-- "“I may not be your Monther, Zagreus, but know that you will always be my Son.”",
 -- 		-- it =
