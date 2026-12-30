@@ -11,7 +11,7 @@ local order = {
 local newData = {}
 
 local installHadesModsFailureText =
-"Are you trying to install {#DialogLegendaryFormat}Zagreus' Journey{#Prev}? Make sure you {#DialogLegendaryFormat}uninstall mods for Hades {#Prev}first! Delete the {#DialogLegendaryFormat}Mods {#Prev}folder in your Hades installation, and {#DialogLegendaryFormat}run modimporter.exe{#Prev}! Then reinstall the mod by setting {#DialogLegendaryFormat}firstTimeSetup {#Prev}and {#DialogLegendaryFormat}uninstall {#Prev}to {#DialogLegendaryFormat}true {#Prev}in the mod's config in your mod manager. "
+"{#DialogLegendaryFormat}Zagreus' Journey{#Prev}를 설치하려 하시나요? 먼저 {#DialogLegendaryFormat}하데스 1의 모드를 모두 제거{#Prev}해야 합니다! 하데스 1 설치 폴더의 {#DialogLegendaryFormat}Mods {#Prev}폴더를 삭제한 뒤 {#DialogLegendaryFormat}modimporter.exe를 실행{#Prev}하세요! 그다음 모드 관리자 설정에서 {#DialogLegendaryFormat}firstTimeSetup{#Prev}과 {#DialogLegendaryFormat}uninstall{#Prev}을 {#DialogLegendaryFormat}true{#Prev}로 바꾸어 모드를 다시 설치해 주세요. "
 
 local modifiedEntries = {
 	FileAccessErrorPC = {
