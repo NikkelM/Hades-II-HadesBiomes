@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0.1
+
+<!--Releasenotes start-->
+### Patch Highlights:
+
+Other fixes and improvements:
+- Added a few additional reaction voicelines after Melinoë drinks from the Styx fountain.
+- Improved the visibility of Skelly's trophies in the Training Grounds. 
+- Fixed: The Elysium fountain restores less health than intended.
+- Fixed: The description text for the "Divided by Death" minor prophecy is missing.
+<!--Releasenotes end-->
+
 ## v2.0.0
 
 <!--Releasenotes start-->

@@ -17,6 +17,7 @@ local hadesObstacleAdditions = {
 			TriggerOnHit = true,
 		},
 		Thing = {
+			Ambient = 0.0,
 			EditorOutlineDrawBounds = false,
 			Graphic = "NikkelM-HadesBiomesCrossroads\\Tilesets\\House\\House_StatueDraped_01",
 			Tallness = 1072.0,
@@ -37,6 +38,7 @@ local hadesObstacleAdditions = {
 			TriggerOnHit = true,
 		},
 		Thing = {
+			Ambient = 0.0,
 			EditorOutlineDrawBounds = false,
 			Graphic = "NikkelM-HadesBiomesCrossroads\\Tilesets\\House\\House_StatueSkelly_01",
 			Tallness = 1035.0,
@@ -57,6 +59,7 @@ local hadesObstacleAdditions = {
 			TriggerOnHit = true,
 		},
 		Thing = {
+			Ambient = 0.0,
 			EditorOutlineDrawBounds = false,
 			Graphic = "NikkelM-HadesBiomesCrossroads\\Tilesets\\House\\House_StatueSkelly_02",
 			Tallness = 1035.0,
@@ -77,6 +80,7 @@ local hadesObstacleAdditions = {
 			TriggerOnHit = true,
 		},
 		Thing = {
+			Ambient = 0.0,
 			EditorOutlineDrawBounds = false,
 			Graphic = "NikkelM-HadesBiomesCrossroads\\Tilesets\\House\\House_StatueSkelly_04",
 			Tallness = 1035.0,

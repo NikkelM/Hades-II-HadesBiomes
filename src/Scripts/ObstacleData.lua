@@ -104,6 +104,12 @@ local obstacleModifications = {
 	HealthFountainElysium = {
 		InheritFrom = { "HealthFountain" },
 		HealingSpentAnimation = "HealthFountainEmptyElysium",
+		HealFraction = 0.40,
+		-- Hades II's fountain upgrades replace the heal fraction instead of adding to it
+		SetupEvents = game.DeepMergeTables(game.ObstacleData.HealthFountain.SetupEvents, {
+			[1] = { Args = { HealFraction = 0.50 } },
+			[2] = { Args = { HealFraction = 0.60 } },
+		}),
 	},
 	ElysiumRubble04 = {
 		DeathFx = "RubbleFall",
@@ -424,6 +430,20 @@ local addedObstacles = {
 	HealthFountainStyx = {
 		InheritFrom = { "HealthFountain" },
 		HealingSpentAnimation = "HealthFountainEmptyStyx",
+		OnUsedVoiceLines = {
+			RandomRemaining = true,
+			BreakIfPlayed = true,
+			PreLineWait = 0.65,
+			Cooldowns = {
+				{ Name = "MelinoeAnyQuipSpeech" },
+			},
+			SuccessiveChanceToPlay = 0.7,
+			{ Cue = "/VO/MelinoeField_3695", Text = "That was vile..." },
+			{ Cue = "/VO/MelinoeField_3692", Text = "...Properly disgusting." },
+			{ Cue = "/VO/Melinoe_2440",      Text = "Disgusting..." },
+			{ Cue = "/VO/Melinoe_2441",      Text = "{#Emph}Eugh..." },
+			{ Cue = "/VO/Melinoe_2670",      Text = "That's... {#Emph}eugh..." },
+		},
 	},
 	CerberusKey = {
 		UseSound = "/Leftovers/World Sounds/Unmask",
